@@ -417,6 +417,10 @@ document.addEventListener('click',ev=>{const b=ev.target.closest('button,tr[data
   const an=!b.closest('.max')&&b.closest('#evo,#ptE,#capas,#mapa,#ciud,#med,#dist,#est,#niv,#hrs,#zPer,#zDias'),y0=an&&an.getBoundingClientRect().top;todo();if(an)scrollBy(0,an.getBoundingClientRect().top-y0)});
 document.addEventListener('keydown',ev=>{if(ev.key==='Escape'){const p=document.querySelector('.panel.max');if(p)p.querySelector('.ag').click()}if((ev.key==='Enter'||ev.key===' ')&&(ev.target.dataset?.c||ev.target.dataset?.ven)&&ev.target.tagName!=='BUTTON'){ev.preventDefault();ev.target.click()}});
 const ro=new ResizeObserver(()=>{if(D){pinRio();pinLluvia();pinZona()}});ro.observe(document.querySelector('main'));
-carga();setInterval(carga,3e5);setInterval(()=>D&&sello(),6e4);
+carga();setInterval(carga,3e5);
+/* si se sube una versión nueva de la página, los celulares que la tienen abierta la cargan solos */
+let VER=null;const mira=async()=>{try{const h=await fetch(location.pathname,{method:'HEAD',cache:'no-store'}),v=(h.headers.get('etag')||'').replace('W/','');if(!h.ok||!v)return;if(!VER)VER=v;else if(v!==VER&&!document.querySelector('.panel.max'))location.replace(location.pathname+'?v='+Date.now())}catch{}};
+mira();setInterval(mira,6e5);document.addEventListener('visibilitychange',()=>{if(!document.hidden){mira();carga()}});
+setInterval(()=>D&&sello(),6e4);
 }
 </script></body></html>
