@@ -1,0 +1,17 @@
+{
+"aviso": 541,
+"zona": "costa norte",
+"dias": [
+{
+"fecha": "2026-12-28",
+"min": 20,
+"max": 100
+},
+{
+"fecha": "2026-12-29",
+"min": 20,
+"max": 110
+}
+],
+"fuente": "https://www.exitosanoticias.pe/actualidad/dos-dias-lluvias-intensas-senamhi-alerta-precipitaciones-extremas-28-29-diciembre-n191293"
+}
