@@ -56,5 +56,55 @@
 "cuando": "2026-12-28T15:23",
 "url": "https://walac.pe/piden-a-familias-de-zonas-riberenas-trasladarse-a-lugares-seguros-ante-riesgo-de-crecida-del-rio-piura/",
 "hasta": "2026-12-29T18:00"
+},
+"lecturas": [
+{
+"e": "ta",
+"t": "2026-12-26T06:00",
+"v": 806,
+"url": "https://eltiempo.pe/local/rio-piura-supera-los-1-000-m%C2%B3-s-en-el-puente-sanchez-cerro-y-mantiene-en-alerta-a-la-region/"
+},
+{
+"e": "ta",
+"t": "2026-12-26T08:00",
+"v": 855.2,
+"url": "https://eltiempo.pe/local/rio-piura-supera-los-1-000-m%C2%B3-s-en-el-puente-sanchez-cerro-y-mantiene-en-alerta-a-la-region/"
+},
+{
+"e": "ta",
+"t": "2026-12-26T10:00",
+"v": 830,
+"url": "https://eltiempo.pe/local/rio-piura-supera-los-1-000-m%C2%B3-s-en-el-puente-sanchez-cerro-y-mantiene-en-alerta-a-la-region/"
+},
+{
+"e": "sc",
+"t": "2026-12-26T06:00",
+"v": 946,
+"url": "https://eltiempo.pe/local/rio-piura-supera-los-1-000-m%C2%B3-s-en-el-puente-sanchez-cerro-y-mantiene-en-alerta-a-la-region/"
+},
+{
+"e": "sc",
+"t": "2026-12-26T08:00",
+"v": 986,
+"url": "https://eltiempo.pe/local/rio-piura-supera-los-1-000-m%C2%B3-s-en-el-puente-sanchez-cerro-y-mantiene-en-alerta-a-la-region/"
+},
+{
+"e": "sc",
+"t": "2026-12-26T10:00",
+"v": 1014,
+"url": "https://eltiempo.pe/local/rio-piura-supera-los-1-000-m%C2%B3-s-en-el-puente-sanchez-cerro-y-mantiene-en-alerta-a-la-region/"
+},
+{
+"e": "ta",
+"t": "2026-12-28T00:00",
+"v": 947,
+"url": "https://larepublica.pe/sociedad/2026/12/28/piura-rios-chira-bigote-y-alamor-alcanzan-umbral-rojo-por-aumento-de-caudales-289016"
+},
+{
+"e": "ta",
+"t": "2026-12-28T04:00",
+"v": 1038,
+"url": "https://larepublica.pe/sociedad/2026/12/28/piura-rios-chira-bigote-y-alamor-alcanzan-umbral-rojo-por-aumento-de-caudales-289016"
 }
+]
 }
