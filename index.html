@@ -322,8 +322,10 @@ function pinRio(){
   let g='';for(const[n,c,l]of [['yellow','var(--y)','Amarillo'],['orange','var(--o)','Naranja'],['red','var(--r)','Rojo']])if(U[n])g+=`<line x1="${m.l}" x2="${W-m.r}" y1="${Yy(U[n])}" y2="${Yy(U[n])}" stroke="${c}" stroke-width="2"/><text x="${m.l+6}" y="${Yy(U[n])-5}" font-size="13" fill="var(--ink)">${l}, ${nf(U[n],s.unit==='m'?1:0)}</text>`;
   for(const v of[0,mx/2])g+=`<text x="0" y="${Yy(v)+4}" font-size="13" fill="var(--mut)">${nf(v,s.unit==='m'?1:0)}</text>`;
   for(let t=Math.ceil((t0-18e6)/864e5)*864e5+18e6;t<t1;t+=864e5)g+=`<line x1="${X(t)}" x2="${X(t)}" y1="${m.t}" y2="${H-m.b}" stroke="var(--line)"/>`+(X(t)<W-60?`<text x="${X(t)+4}" y="${H-8}" font-size="13" fill="var(--mut)">${diaC(new Date(t))}</text>`:'');
-  const xy=x=>`${X(+T(x[0])).toFixed(1)},${Yy(x[1]).toFixed(1)}`,pt=k.map(xy);
-  if(pt.length)g+=`<path d="M${X(t0)},${Yy(0)}L${pt.join('L')}L${X(+T(k.at(-1)[0]))},${Yy(0)}Z" fill="var(--silt)" opacity=".22"/><path d="M${pt.join('L')}" fill="none" stroke="var(--silt)" stroke-width="3" stroke-linejoin="round"/>`;
+  const xy=x=>`${X(+T(x[0])).toFixed(1)},${Yy(x[1]).toFixed(1)}`;
+  /* si faltan más de 3 horas, la línea se corta */
+  const tr=[];k.forEach((x,i)=>{if(!i||+T(x[0])-+T(k[i-1][0])>108e5)tr.push([]);tr.at(-1).push(x)});
+  for(const q of tr){const p=q.map(xy),a=X(+T(q[0][0])),z=X(+T(q.at(-1)[0]));g+=`<path d="M${a},${Yy(0)}L${p.join('L')}L${z},${Yy(0)}Z" fill="var(--silt)" opacity=".22"/><path d="M${p.join('L')}l.01,0" fill="none" stroke="var(--silt)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>`}
   if(pe.length>1&&!k.length)g+=`<path d="M${pe.map(xy).join('L')}" fill="none" stroke="var(--ink)" stroke-width="1.5" stroke-dasharray="4 5"/>`;
   g+=pe.map(x=>`<circle r="6" fill="var(--ink)" stroke="var(--bg)" stroke-width="2" cx="${xy(x).split(',')[0]}" cy="${xy(x).split(',')[1]}"/>`).join('');
   $('serie').innerHTML=`${g}<line id="cur" y1="${m.t}" y2="${H-m.b}" stroke="var(--ink)" opacity="0"/>`;
