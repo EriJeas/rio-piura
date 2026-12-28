@@ -112,6 +112,8 @@ function pinOnda(){
   const t=+T(m[0]),sube=x.at(-1)===m,h=q=>{const d=new Date(q),z=hora(d).replace(':00','');return`${diaC(d)}, ${z}`},el=q=>/^12\s?a/.test(hora(new Date(q)).replace(':00',''))?`la medianoche del ${diaC(new Date(q-36e5))} al ${diaC(new Date(q))}`:`el ${h(q)}`;
   $('onda').innerHTML=`<p><b>Viene una crecida hacia la ciudad.</b> Aguas arriba, en Ñácara, el río ${sube?'va en':'llegó a'} <b>${nf(m[1])} m³/s</b> (${esc(h(t))})${sube?' y sigue subiendo':''}. En crecidas de 2026, el pico tardó de 14 a 37 horas en llegar: ${sube?'como muy pronto,':'entre'} <b>${esc(el(t+14*36e5))}</b>${sube?'':` y <b>${esc(el(t+37*36e5))}</b>`}. El río en la ciudad está ahora en ${nf(e?.value)} m³/s.</p>`;$('onda').innerHTML=$('onda').innerHTML.replace('m.</b>. El','m.</b> El')
 }
+/* hacia dónde va el río en las últimas 3 horas, no en las últimas 6 */
+const rumbo=e=>{const d=e?.trend?.delta_3h;return d==null?'sin tendencia':d>=15?'subiendo':d<=-15?'bajando':'estable'};
 function modelo(){
   const e=E();if(!e||e.value==null)return null;
   const v=D.rain_now.filter(r=>CUENCA.includes(r.code)&&r.hours_24h>=12&&r.sum_24h_mm!=null).map(r=>r.sum_24h_mm),p24=v.length?v.reduce((a,b)=>a+b,0)/v.length:0;
@@ -267,7 +269,7 @@ function pinProb(){
   ${[210,320,430].map(x=>`<rect x="${x-7}" y="46" width="14" height="326" fill="var(--ink)" opacity=".16"/>`).join('')}<rect x="0" y="34" width="640" height="14" fill="var(--ink)"/><path d="M0 22H640${Array.from({length:33},(_,i)=>`M${i*20} 22V34`).join('')}" stroke="var(--ink)" stroke-width="2"/>
   <text x="6" y="98" font-size="15" fill="var(--ink)">Piura</text><text x="636" y="98" text-anchor="end" font-size="15" fill="var(--ink)">Castilla</text>
   ${ln(2500,'2,500 peligro serio','var(--ink)')}${ln(1900,'1,900 rojo','var(--r)')}
-  <circle cx="${(x0+x1)/2}" cy="${Y+2}" r="0"/><text x="320" y="${Math.min(330,Y+62)}" text-anchor="middle" font-size="46" font-weight="700" fill="#fff" style="font-family:'Red Hat Display',system-ui,sans-serif">${nf(e.value)}</text><text x="320" y="${Math.min(354,Y+86)}" text-anchor="middle" font-size="17" fill="#fff">m³/s, nivel ${esc(e.status)}, ${esc(e.trend?.label||'sin tendencia')}</text><rect x="0" y="412" width="640" height="18" fill="${c}"/>`;
+  <circle cx="${(x0+x1)/2}" cy="${Y+2}" r="0"/><text x="320" y="${Math.min(330,Y+62)}" text-anchor="middle" font-size="46" font-weight="700" fill="#fff" style="font-family:'Red Hat Display',system-ui,sans-serif">${nf(e.value)}</text><text x="320" y="${Math.min(354,Y+86)}" text-anchor="middle" font-size="17" fill="#fff">m³/s, nivel ${esc(e.status)}, ${esc(rumbo(e))}</text><rect x="0" y="412" width="640" height="18" fill="${c}"/>`;
 }
 /* ---- río ---- */
 function pinRio(){
