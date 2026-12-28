@@ -1,6 +1,60 @@
-{"revisado":"2026-12-28T16:55","nota":"Sin comunicado nuevo hoy","puentes":[
-{"n":"Cáceres","est":"abierto","txt":"Reabrió a vehículos","cuando":"2026-12-27T15:31","quien":"La República","url":"https://larepublica.pe/politica/2026/12/27/piura-reabren-puentes-sanchez-cerro-y-caceres-pero-persiste-el-riesgo-en-el-bajo-piura-hnews-2666466","rojo":true},
-{"n":"Eguiguren","est":"abierto","txt":"Seguía abierto","cuando":"2026-12-27","quien":"Diario Correo","url":"https://diariocorreo.pe/edicion/piura/crecida-del-rio-piura-pone-en-alerta-al-bajo-piura-noticia/","rojo":false},
-{"n":"Sánchez Cerro","est":"abierto","txt":"Reabrió a vehículos","cuando":"2026-12-27T15:31","quien":"La República","url":"https://larepublica.pe/politica/2026/12/27/piura-reabren-puentes-sanchez-cerro-y-caceres-pero-persiste-el-riesgo-en-el-bajo-piura-hnews-2666466","rojo":true},
-{"n":"San Miguel","pie":true,"est":"sd","txt":"Sin anuncio de cierre","cuando":"2026-12-26T20:10","quien":"Piura Virtual","url":"https://piuravirtual.com/puentes-rio-piura-cierre-preventivo-esta-noche-nivel-naranja-26-diciembre-2026/","rojo":true},
-{"n":"Bolognesi","est":"abierto","txt":"Seguía abierto","cuando":"2026-12-27","quien":"Diario Correo","url":"https://diariocorreo.pe/edicion/piura/crecida-del-rio-piura-pone-en-alerta-al-bajo-piura-noticia/","rojo":true}]}
+{
+"revisado": "2026-12-28T17:10",
+"nota": "Sin comunicado nuevo sobre cierres",
+"puentes": [
+{
+"n": "Cáceres",
+"est": "abierto",
+"txt": "Reabrió a vehículos",
+"cuando": "2026-12-27T15:31",
+"quien": "La República",
+"url": "https://larepublica.pe/politica/2026/12/27/piura-reabren-puentes-sanchez-cerro-y-caceres-pero-persiste-el-riesgo-en-el-bajo-piura-hnews-2666466",
+"rojo": true
+},
+{
+"n": "Eguiguren",
+"est": "abierto",
+"txt": "Seguía abierto",
+"cuando": "2026-12-27",
+"quien": "Diario Correo",
+"url": "https://diariocorreo.pe/edicion/piura/crecida-del-rio-piura-pone-en-alerta-al-bajo-piura-noticia/",
+"rojo": false
+},
+{
+"n": "Sánchez Cerro",
+"est": "abierto",
+"txt": "Reabrió a vehículos",
+"cuando": "2026-12-27T15:31",
+"quien": "La República",
+"url": "https://larepublica.pe/politica/2026/12/27/piura-reabren-puentes-sanchez-cerro-y-caceres-pero-persiste-el-riesgo-en-el-bajo-piura-hnews-2666466",
+"rojo": true
+},
+{
+"n": "San Miguel",
+"pie": true,
+"est": "sd",
+"txt": "Sin anuncio de cierre",
+"cuando": "2026-12-26T20:10",
+"quien": "Piura Virtual",
+"url": "https://piuravirtual.com/puentes-rio-piura-cierre-preventivo-esta-noche-nivel-naranja-26-diciembre-2026/",
+"rojo": true
+},
+{
+"n": "Bolognesi",
+"est": "abierto",
+"txt": "Seguía abierto",
+"cuando": "2026-12-27",
+"quien": "Diario Correo",
+"url": "https://diariocorreo.pe/edicion/piura/crecida-del-rio-piura-pone-en-alerta-al-bajo-piura-noticia/",
+"rojo": true
+}
+],
+"oficial": {
+"tit": "Aviso oficial: aléjate del río",
+"txt": "El Proyecto Especial Chira Piura (Gobierno Regional) advierte que el río podría superar el nivel rojo en la ciudad entre la noche del lunes 28 y la madrugada del martes 29. Pide a las familias que viven cerca del cauce o la ribera que se trasladen a zonas seguras.",
+"quien": "Walac",
+"cuando": "2026-12-28T15:23",
+"url": "https://walac.pe/piden-a-familias-de-zonas-riberenas-trasladarse-a-lugares-seguros-ante-riesgo-de-crecida-del-rio-piura/",
+"hasta": "2026-12-29T18:00"
+}
+}
