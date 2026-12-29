@@ -1,6 +1,6 @@
 {
 "revisado": "2026-12-28T20:36",
-"nota": "Sin comunicado nuevo sobre cierres. Si arriba no ves «En pocas palabras», cierra esta página y vuelve a abrirla",
+"nota": "Sin comunicado nuevo sobre cierres",
 "puentes": [
 {
 "n": "Cáceres",
@@ -50,12 +50,20 @@
 }
 ],
 "oficial": {
-"tit": "Aviso oficial: aléjate del río",
-"txt": "El Proyecto Especial Chira Piura (Gobierno Regional) advierte que el río podría superar el nivel rojo en la ciudad entre la noche del lunes 28 y la madrugada del martes 29. Pide a las familias que viven cerca del cauce o la ribera que se trasladen a zonas seguras. Senamhi espera el máximo, de 1,800 a 1,900 m³/s, el martes 29 antes del mediodía.",
+"tit": "Aviso oficial: evacuación preventiva",
+"txt": "El COER, el centro de emergencias de la región Piura, recomienda que salgan de forma preventiva las personas expuestas junto al río, desde la presa Los Ejidos hasta el Bajo Piura. Espera que el río llegue al inicio del nivel rojo en la ciudad, de 1,800 a 1,900 m³/s, el martes 29 antes del mediodía, y que lo más alto pase por Cura Mori hacia las 5 p. m.",
+"quien": "RPP",
+"cuando": "2026-12-28T19:27",
+"url": "https://rpp.pe/peru/piura/rio-piura-llegaria-a-umbral-rojo-este-martes-29-de-diciembre-posibles-desbordes-noticia-1724752",
+"hasta": "2026-12-30T06:00",
+"mas": [
+{
+"txt": "El Proyecto Especial Chira Piura advierte que podría pasar del nivel rojo antes, entre esta noche y la madrugada.",
 "quien": "Walac",
-"cuando": "2026-12-28T15:23",
 "url": "https://walac.pe/piden-a-familias-de-zonas-riberenas-trasladarse-a-lugares-seguros-ante-riesgo-de-crecida-del-rio-piura/",
-"hasta": "2026-12-29T18:00"
+"hasta": "2026-12-29T08:00"
+}
+]
 },
 "lecturas": [
 {
