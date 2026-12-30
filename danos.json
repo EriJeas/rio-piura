@@ -1,5 +1,5 @@
 {
- "revisado": "2026-12-30T03:23",
+ "revisado": "2026-12-30T06:23",
  "tot": [
   {
    "n": "Al menos 7",
@@ -95,10 +95,10 @@
    ],
    "g": 4,
    "n": "Accesos a Tambogrande",
-   "t": "El 28, el alcalde dijo que estaban cortadas las vías a Sullana y a Chulucanas y que solo quedaba la de Piura. El 29, Infobae informó que el agua también impedía el paso hacia Piura, en Locuto. Sutran marcaba paso restringido hacia Chulucanas.",
-   "f": "2026-12-28",
-   "q": "Alcalde, en AP Noticias",
-   "url": "https://www.apnoticias.pe/piura-distrito-de-tambogrande-esta-a-punto-de-quedar-aislado-alerta-alcalde-segundo-melendez-1530574",
+   "t": "Según el alcalde, están bloqueadas las vías a Sullana, Chulucanas y Piura. Advirtió que el distrito iba a quedar aislado. El 29, Sutran marcaba paso restringido hacia Chulucanas.",
+   "f": "2026-12-30",
+   "q": "Alcalde, en El Comercio",
+   "url": "https://elcomercio.pe/lima/sucesos/el-pais-en-riesgo-de-conexion-22-puntos-interrumpidos-en-la-red-vial-nacional-y-tumbes-quedo-aislado-noticia/",
    "o": "of"
   },
   {
@@ -830,10 +830,10 @@
    ],
    "g": 4,
    "n": "Puente Pariñas, Panamericana entre Talara y Máncora",
-   "t": "Sin paso: la quebrada Pariñas se llevó parte del puente. El MTC calcula unas tres semanas para instalar uno modular. No hay ruta alterna anunciada.",
-   "f": "2026-12-29",
-   "q": "Ministro de Transportes, en Correo",
-   "url": "https://diariocorreo.pe/peru/mtc-preve-reponer-el-puente-parinas-en-tres-semanas-tras-colapso-en-piura-noticia/",
+   "t": "Sin paso: la quebrada Pariñas se llevó parte del puente. Instalar uno modular tomaría 21 días, y el Ministerio de Transportes todavía evalúa una ruta alterna.",
+   "f": "2026-12-30",
+   "q": "El Comercio",
+   "url": "https://elcomercio.pe/lima/sucesos/el-pais-en-riesgo-de-conexion-22-puntos-interrumpidos-en-la-red-vial-nacional-y-tumbes-quedo-aislado-noticia/",
    "o": "of"
   },
   {
@@ -1142,6 +1142,21 @@
    "q": "Vecinos, en RPP",
    "url": "https://rpp.pe/peru/piura/rio-piura-supero-umbral-rojo-con-mas-de-2-000-m3-s-mientras-lluvias-se-intensifican-en-diversas-zonas-de-la-region-noticia-1724933",
    "o": "pr"
+  },
+  {
+   "u": [
+    "200104"
+   ],
+   "k": [
+    "cal"
+   ],
+   "g": 2,
+   "n": "Calles junto a la Municipalidad de Castilla",
+   "t": "Inundadas por la lluvia fuerte de la madrugada, según un video publicado a las 3:08 a. m.",
+   "f": "2026-12-30",
+   "q": "Cutivalú, en TikTok",
+   "url": "https://www.tiktok.com/@cutivalu.pe/video/7725005940386221333",
+   "o": "re"
   }
  ],
  "fuera": [

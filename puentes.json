@@ -1,5 +1,5 @@
 {
- "revisado": "2026-12-30T03:23",
+ "revisado": "2026-12-30T06:23",
  "nota": "Cáceres reabrió solo para peatones; Sánchez Cerro sigue cerrado para todos",
  "puentes": [
   {
@@ -59,10 +59,10 @@
   "hasta": "2026-12-31T06:00",
   "mas": [
    {
-    "txt": "Senamhi también puso en rojo la ciudad: avisa de un probable desborde hasta las 8 a. m. del miércoles 30. Nombra 12 lugares, varios en el Bajo Piura: Chato Chico, Chato Grande, San Pedro, Nuevo San Pedro, Pozo de los Ramos, Nuevo Pozo de los Ramos, Santa Rosa, Algarrobal, Los Mores, San Antonio, Pedregal y Nuevo Pedregal (Pedregal Grande). Si vives en uno de ellos, sal ya. También hay peligro en las zonas bajas de la ciudad.",
+    "txt": "Senamhi también puso en rojo la ciudad: avisó de un probable desborde hasta las 8 a. m. del miércoles 30. Nombra 12 lugares, varios en el Bajo Piura: Chato Chico, Chato Grande, San Pedro, Nuevo San Pedro, Pozo de los Ramos, Nuevo Pozo de los Ramos, Santa Rosa, Algarrobal, Los Mores, San Antonio, Pedregal y Nuevo Pedregal (Pedregal Grande). Si vives en uno de ellos, sal ya. También hay peligro en las zonas bajas de la ciudad.",
     "quien": "Aviso N.° 2053 de Senamhi, en Piura Virtual",
     "url": "https://piuravirtual.com/alerta-roja-rio-piura-puente-eguiguren-aviso-2053-senamhi-12-zonas-hasta-miercoles-30-diciembre-2026/",
-    "hasta": "2026-12-30T08:00",
+    "hasta": "2026-12-30T08:40",
     "sig": 1
    },
    {
@@ -101,10 +101,17 @@
     "sig": 1
    },
    {
-    "txt": "En Castilla, el agua del río entra por las compuertas al cercado y a la avenida Ramón Castilla, según informó el subprefecto del distrito el 29 en la mañana. Evita esa zona.",
+    "txt": "También en Castilla, la lluvia de la madrugada inundó las calles junto a la municipalidad, según Cutivalú. Evita esa zona.",
+    "quien": "Cutivalú, en TikTok",
+    "url": "https://www.tiktok.com/@cutivalu.pe/video/7725005940386221333",
+    "hasta": "2026-12-30T18:00",
+    "sig": 1
+   },
+   {
+    "txt": "El 29 en la mañana, el agua del río entraba por las compuertas al cercado de Castilla y a la avenida Ramón Castilla, según el subprefecto del distrito. No sabemos si sigue.",
     "quien": "Correo",
     "url": "https://diariocorreo.pe/edicion/piura/torrencial-lluvia-provoca-inundaciones-en-el-cercado-y-el-mercado-de-castilla-noticia/",
-    "hasta": "2026-12-30T06:00",
+    "hasta": "2026-12-30T18:00",
     "sig": 1
    },
    {
@@ -615,10 +622,28 @@
    "t": "2026-12-30T00:00",
    "v": 2033,
    "url": "https://x.com/CoerPiuraRegion/status/2138148804125659545"
+  },
+  {
+   "e": "na",
+   "t": "2026-12-30T04:00",
+   "v": 847,
+   "url": "https://x.com/CoerPiuraRegion/status/2138231506153660465"
+  },
+  {
+   "e": "ta",
+   "t": "2026-12-30T04:00",
+   "v": 674,
+   "url": "https://x.com/CoerPiuraRegion/status/2138231506153660465"
+  },
+  {
+   "e": "sc",
+   "t": "2026-12-30T04:00",
+   "v": 2094,
+   "url": "https://x.com/CoerPiuraRegion/status/2138231506153660465"
   }
  ],
  "via": {
-  "revisado": "2026-12-30T03:23",
+  "revisado": "2026-12-30T06:23",
   "puntos": [
    {
     "k": "sl",
@@ -642,10 +667,10 @@
   "aviso": {
    "est": "no",
    "tit": "No hay paso a Máncora",
-   "txt": "Entre Talara y Máncora no hay paso: la quebrada Pariñas se llevó parte del puente. El ministro de Transportes calcula unas tres semanas para instalar uno modular, y todavía no hay ruta alterna",
-   "cuando": "2026-12-29T13:55",
-   "quien": "Correo",
-   "url": "https://diariocorreo.pe/peru/mtc-preve-reponer-el-puente-parinas-en-tres-semanas-tras-colapso-en-piura-noticia/",
+   "txt": "Entre Talara y Máncora no hay paso: la quebrada Pariñas se llevó parte del puente. Instalar uno modular tomaría unas tres semanas, y el Ministerio de Transportes todavía evalúa una ruta alterna",
+   "cuando": "2026-12-30T00:01",
+   "quien": "El Comercio",
+   "url": "https://elcomercio.pe/lima/sucesos/el-pais-en-riesgo-de-conexion-22-puntos-interrumpidos-en-la-red-vial-nacional-y-tumbes-quedo-aislado-noticia/",
    "nota": "Entre Sullana y Talara, en Santa Lucía, el MTC habilitó un carril con paso restringido, pero el mapa de Sutran de las 12:42 p. m. del 29 todavía marcaba sin paso el km 1083, en La Brea. También marcaba paso restringido entre Piura y Sullana, en el km 1008, por agua en la pista.",
    "nq": "Sutran y MTC, en Piura Virtual",
    "nurl": "https://piuravirtual.com/carreteras-cortadas-piura-hoy-martes-29-diciembre-2026-lista-sutran-donde-no-hay-paso/",
