@@ -1,5 +1,5 @@
 {
- "revisado": "2026-12-30T06:23",
+ "revisado": "2026-12-30T08:27",
  "tot": [
   {
    "n": "Al menos 7",
@@ -160,7 +160,7 @@
    ],
    "g": 2,
    "n": "Urbanización Ignacio Merino y El Chilcal",
-   "t": "El agua llegó a dos metros en algunos sectores y entró a las casas.",
+   "t": "El agua llegó a dos metros en algunos sectores y entró a las casas. El 29, el Ministerio de Vivienda sacaba agua de lluvia con bombas en esas dos zonas, en Residencial Piura y en la avenida Grau (Piura Virtual).",
    "f": "2026-12-23",
    "q": "Norte Sostenible",
    "url": "https://nortesostenible.com/piura-lluvias-dejan-siete-muertos-y-mas-de-40000-afectados-en-la-region/",
@@ -671,7 +671,7 @@
    ],
    "g": 3,
    "n": "Quebrada Santa Lucía, Panamericana entre Sullana y Talara",
-   "t": "El agua se llevó parte de la pista. Provías habilitó un carril temporal, con paso controlado. El mapa de Sutran todavía marcaba sin paso el km 1083, en La Brea, a las 12:42 p. m.",
+   "t": "El agua se llevó parte de la pista. Provías habilitó un carril temporal, con paso controlado. A las 9:48 p. m., el mapa de Sutran todavía marcaba cortes en La Brea (Piura Virtual).",
    "f": "2026-12-29",
    "q": "La República",
    "url": "https://larepublica.pe/sociedad/2026/12/29/lluvias-en-piura-destruyen-puentes-provocan-socavones-y-dejan-localidades-aisladas-en-talara-y-tambogrande-1617272",
@@ -1157,6 +1157,21 @@
    "q": "Cutivalú, en TikTok",
    "url": "https://www.tiktok.com/@cutivalu.pe/video/7725005940386221333",
    "o": "re"
+  },
+  {
+   "u": [
+    "200114"
+   ],
+   "k": [
+    "ser"
+   ],
+   "g": 3,
+   "n": "Electricidad en Locuto, Tambogrande",
+   "t": "Al 29, la empresa ENOSA todavía no recuperaba todo el servicio de luz en Locuto y sus anexos.",
+   "f": "2026-12-29",
+   "q": "ENOSA, en Piura Virtual",
+   "url": "https://piuravirtual.com/semaforo-piurano-miercoles-30-diciembre-2026/",
+   "o": "of"
   }
  ],
  "fuera": [
@@ -1169,7 +1184,7 @@
    ],
    "g": 2,
    "n": "Carretera Olmos–Piura, km 130, en Lambayeque",
-   "t": "Paso restringido y por turnos desde las 9:30 a. m. del 29, según IIRSA Norte, la empresa que administra la vía. El mapa de Sutran todavía la marcaba cortada a las 12:42 p. m. Consulta gratis al 0800-00369.",
+   "t": "Paso restringido y por turnos desde las 9:30 a. m. del 29, según IIRSA Norte, la empresa que administra la vía. A las 9:48 p. m. del 29, Sutran marcaba paso restringido en Querpón (Piura Virtual). Consulta gratis al 0800-00369.",
    "f": "2026-12-29",
    "q": "IIRSA Norte, en Piura Virtual",
    "url": "https://piuravirtual.com/carreteras-cortadas-piura-hoy-martes-29-diciembre-2026-lista-sutran-donde-no-hay-paso/",

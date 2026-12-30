@@ -1,5 +1,5 @@
 {
- "revisado": "2026-12-30T06:23",
+ "revisado": "2026-12-30T08:27",
  "nota": "Cáceres reabrió solo para peatones; Sánchez Cerro sigue cerrado para todos",
  "puentes": [
   {
@@ -59,10 +59,10 @@
   "hasta": "2026-12-31T06:00",
   "mas": [
    {
-    "txt": "Senamhi también puso en rojo la ciudad: avisó de un probable desborde hasta las 8 a. m. del miércoles 30. Nombra 12 lugares, varios en el Bajo Piura: Chato Chico, Chato Grande, San Pedro, Nuevo San Pedro, Pozo de los Ramos, Nuevo Pozo de los Ramos, Santa Rosa, Algarrobal, Los Mores, San Antonio, Pedregal y Nuevo Pedregal (Pedregal Grande). Si vives en uno de ellos, sal ya. También hay peligro en las zonas bajas de la ciudad.",
-    "quien": "Aviso N.° 2053 de Senamhi, en Piura Virtual",
-    "url": "https://piuravirtual.com/alerta-roja-rio-piura-puente-eguiguren-aviso-2053-senamhi-12-zonas-hasta-miercoles-30-diciembre-2026/",
-    "hasta": "2026-12-30T08:40",
+    "txt": "Senamhi también puso en rojo la ciudad: avisó de un probable desborde hasta las 4 p. m. del miércoles 30. Nombra 12 lugares, varios en el Bajo Piura: Chato Chico, Chato Grande, San Pedro, Nuevo San Pedro, Pozo de los Ramos, Nuevo Pozo de los Ramos, Santa Rosa, Algarrobal, Los Mores, San Antonio, Pedregal y Nuevo Pedregal (Pedregal Grande). Si vives en uno de ellos, sal ya. También hay peligro en las zonas bajas de la ciudad.",
+    "quien": "Aviso N.° 2053 de Senamhi",
+    "url": "https://observatorio.senamhi.gob.pe/avisos/avisos-hidrologicos/71361?stationCode=210503",
+    "hasta": "2026-12-30T16:40",
     "sig": 1
    },
    {
@@ -76,7 +76,7 @@
     "txt": "Sin confirmación oficial: un video del 29 muestra que el río ya se salió en el fundo Stewart, en Los Ejidos del Norte, al norte de la ciudad. Si vives por ahí, sal ya a una zona alta.",
     "quien": "Yaku Noticias, en TikTok",
     "url": "https://www.tiktok.com/@yaku.noticias/video/7724790351550041364",
-    "hasta": "2026-12-30T12:00",
+    "hasta": "2026-12-30T18:00",
     "sig": 1
    },
    {
@@ -115,10 +115,10 @@
     "sig": 1
    },
    {
-    "txt": "El río Chira también está en rojo: 3,030 m³/s en Sullana a las 5 p. m. del 29. El Proyecto Especial Chira Piura pide alejarse de las riberas y poner a salvo bienes y animales.",
-    "quien": "Proyecto Especial Chira Piura, en Piura Virtual",
-    "url": "https://piuravirtual.com/rio-chira-3030-m3-s-sullana-poechos-pechp-retirar-animales-riberas-29-diciembre-2026/",
-    "hasta": "2026-12-30T10:00",
+    "txt": "El río Chira también sigue en rojo, aunque baja: 2,141 m³/s a las 8 a. m. del 30 en el puente Simón Rodríguez, en Amotape. Allí el rojo empieza en 1,300. Aléjate de las riberas.",
+    "quien": "Senamhi, estación Simón Rodríguez. Aviso N.° 2025, hasta la medianoche del miércoles 30",
+    "url": "https://observatorio.senamhi.gob.pe/avisos/avisos-hidrologicos/71298?stationCode=47E0B1DE",
+    "hasta": "2026-12-30T18:00",
     "sig": 1
    }
   ],
@@ -640,16 +640,52 @@
    "t": "2026-12-30T04:00",
    "v": 2094,
    "url": "https://x.com/CoerPiuraRegion/status/2138231506153660465"
+  },
+  {
+   "e": "na",
+   "t": "2026-12-30T06:00",
+   "v": 914,
+   "url": "https://x.com/CoerPiuraRegion/status/2138244454230147497"
+  },
+  {
+   "e": "ta",
+   "t": "2026-12-30T06:00",
+   "v": 918,
+   "url": "https://x.com/CoerPiuraRegion/status/2138244454230147497"
+  },
+  {
+   "e": "sc",
+   "t": "2026-12-30T06:00",
+   "v": 2083,
+   "url": "https://x.com/CoerPiuraRegion/status/2138244454230147497"
+  },
+  {
+   "e": "na",
+   "t": "2026-12-30T07:00",
+   "v": 938,
+   "url": "https://x.com/CoerPiuraRegion/status/2138258015430082848"
+  },
+  {
+   "e": "ta",
+   "t": "2026-12-30T07:00",
+   "v": 1133,
+   "url": "https://x.com/CoerPiuraRegion/status/2138258015430082848"
+  },
+  {
+   "e": "sc",
+   "t": "2026-12-30T07:00",
+   "v": 2083,
+   "url": "https://x.com/CoerPiuraRegion/status/2138258015430082848"
   }
  ],
  "via": {
-  "revisado": "2026-12-30T06:23",
+  "revisado": "2026-12-30T08:27",
   "puntos": [
    {
     "k": "sl",
     "n": "Quebrada Santa Lucía, en La Brea (Panamericana Norte, km 1071 a 1085)",
     "est": "parcial",
-    "txt": "El agua se llevó parte de la pista. Provías habilitó un carril temporal, con paso controlado",
+    "txt": "El agua se llevó parte de la pista. Provías habilitó un carril temporal, con paso controlado. A las 9:48 p. m. del 29, Sutran todavía marcaba cortes en La Brea (Piura Virtual)",
     "cuando": "2026-12-29T13:23",
     "quien": "La República",
     "url": "https://larepublica.pe/sociedad/2026/12/29/lluvias-en-piura-destruyen-puentes-provocan-socavones-y-dejan-localidades-aisladas-en-talara-y-tambogrande-1617272"
@@ -671,9 +707,9 @@
    "cuando": "2026-12-30T00:01",
    "quien": "El Comercio",
    "url": "https://elcomercio.pe/lima/sucesos/el-pais-en-riesgo-de-conexion-22-puntos-interrumpidos-en-la-red-vial-nacional-y-tumbes-quedo-aislado-noticia/",
-   "nota": "Entre Sullana y Talara, en Santa Lucía, el MTC habilitó un carril con paso restringido, pero el mapa de Sutran de las 12:42 p. m. del 29 todavía marcaba sin paso el km 1083, en La Brea. También marcaba paso restringido entre Piura y Sullana, en el km 1008, por agua en la pista.",
-   "nq": "Sutran y MTC, en Piura Virtual",
-   "nurl": "https://piuravirtual.com/carreteras-cortadas-piura-hoy-martes-29-diciembre-2026-lista-sutran-donde-no-hay-paso/",
+   "nota": "Entre Sullana y Talara, en Santa Lucía, el MTC habilitó un carril con paso restringido, pero el mapa de Sutran de las 9:48 p. m. del 29 todavía marcaba cortes en La Brea. También marcaba paso restringido entre Piura y Sullana, en el km 1008.",
+   "nq": "Sutran, en Piura Virtual",
+   "nurl": "https://piuravirtual.com/semaforo-piurano-miercoles-30-diciembre-2026/",
    "nota2": "El Gobierno anunció helicópteros, sobre todo para emergencias de salud, y un buque para personas varadas y productos. La nota, de las 2:25 p. m. del 29, no indica horarios ni puertos.",
    "nq2": "RPP",
    "nurl2": "https://rpp.pe/politica/gobierno/keiko-fujimori-anuncia-puente-aereo-y-maritimo-para-rescatar-a-personas-varadas-tras-colapso-del-puente-parinas-noticia-1724873"
