@@ -1,5 +1,5 @@
 {
- "revisado": "2026-12-30T14:29",
+ "revisado": "2026-12-30T16:26",
  "nota": "Cáceres y Sánchez Cerro: hasta la 1:27 p. m. no se conocía ningún anuncio de reapertura. Perú21 informó en la mañana que Eguiguren y Bolognesi seguían habilitados",
  "puentes": [
   {
@@ -65,17 +65,31 @@
     "sig": 1
    },
    {
-    "txt": "El peligro sigue, aunque Senamhi pasó su aviso para la ciudad de rojo a naranja el miércoles 30 al mediodía, con 1,815 m³/s. El rojo empieza en 1,900. El aviso rige hasta la medianoche y nombra los mismos 12 lugares, varios en el Bajo Piura: Chato Chico, Chato Grande, San Pedro, Nuevo San Pedro, Pozo de los Ramos, Nuevo Pozo de los Ramos, Santa Rosa, Algarrobal, Los Mores, San Antonio, Pedregal y Nuevo Pedregal (Pedregal Grande). La alerta roja del COER sigue: si estás en uno de ellos, sal ya. Si ya saliste, no regreses todavía, tampoco a las zonas bajas de la ciudad.",
+    "txt": "El peligro sigue, aunque Senamhi pasó su aviso para la ciudad de rojo a naranja el miércoles 30 al mediodía, con 1,815 m³/s. El rojo empieza en 1,900. A las 2 p. m., el PECHP también midió menos: 1,887. Aun así, el COER lo sigue marcando en rojo. Además, viene más agua de Tambogrande y puede llover fuerte esta noche. El aviso rige hasta la medianoche y nombra los mismos 12 lugares, varios en el Bajo Piura: Chato Chico, Chato Grande, San Pedro, Nuevo San Pedro, Pozo de los Ramos, Nuevo Pozo de los Ramos, Santa Rosa, Algarrobal, Los Mores, San Antonio, Pedregal y Nuevo Pedregal (Pedregal Grande). La alerta roja del COER sigue: si estás en uno de ellos, sal ya. Si ya saliste, no regreses todavía, tampoco a las zonas bajas de la ciudad.",
     "quien": "Aviso N.° 2064 de Senamhi",
     "url": "https://observatorio.senamhi.gob.pe/avisos/avisos-hidrologicos/71375?stationCode=210503",
     "hasta": "2026-12-31T00:00",
     "sig": 1
    },
    {
+    "txt": "Tambogrande sigue con aviso rojo de Senamhi hasta las 5 a. m. del jueves 31. A las 12 p. m. del 30, el río llevaba allí 2,009 m³/s y subía; Senamhi no ha publicado un dato más nuevo. A las 2 p. m., el PECHP midió 1,216, también subiendo. El rojo empieza en 1,200. Aléjate de la ribera.",
+    "quien": "Aviso N.° 2031 de Senamhi",
+    "url": "https://observatorio.senamhi.gob.pe/avisos/avisos-hidrologicos/71316?stationCode=47E0522C",
+    "hasta": "2026-12-31T05:00",
+    "sig": 1
+   },
+   {
     "txt": "En el Bajo Piura, las crecidas ya causaron desbordes que afectaron cultivos y poblados, confirmó el 30 un especialista de Senamhi. No precisó dónde. Lo más alto que pasó por la ciudad, a las 4 a. m., va hacia allá y no hay hora oficial de llegada: no esperes una hora para salir.",
     "quien": "Senamhi, en Piura Virtual",
     "url": "https://piuravirtual.com/rio-piura-crecida-hacia-bajo-piura-cura-mori-sin-hora-oficial-miercoles-30-diciembre-2026/",
-    "hasta": "2026-12-30T20:00",
+    "hasta": "2026-12-31T08:00",
+    "sig": 1
+   },
+   {
+    "txt": "El río ya se salió en diez sectores del Medio Piura, río arriba de la ciudad, entre ellos Ejidos del Norte, La Palma, El Cerezal, Curumuy y Olivares–San Fernando, según los agricultores. Si vives por ahí, sal a una zona alta.",
+    "quien": "La República, 30 de diciembre",
+    "url": "https://larepublica.pe/sociedad/2026/12/30/rio-piura-se-desborda-y-afecta-600-hectareas-de-cultivos-agricultores-reportan-perdidas-de-mas-de-s10-millones-2177130",
+    "hasta": "2026-12-31T08:00",
     "sig": 1
    },
    {
@@ -86,59 +100,24 @@
     "sig": 1
    },
    {
+    "txt": "También en Castilla, el Ministerio de Defensa anunció seis motobombas para el cruce de las avenidas Piura y Tacna, Chiclayito y San Antonio, pero no dijo desde cuándo funcionarán. No camines por calles inundadas: el agua puede tapar buzones abiertos.",
+    "quien": "Ministerio de Defensa, en Piura Virtual",
+    "url": "https://piuravirtual.com/motobombas-castilla-seis-avenida-piura-tacna-chiclayito-san-antonio-mindef-anin-30-diciembre-2026/",
+    "hasta": "2026-12-31T08:00",
+    "sig": 1
+   },
+   {
     "txt": "Sin confirmación oficial: un video que Cutivalú publicó el 29 a las 7:07 p. m. muestra que siguen cayendo losas de la pared de concreto que protege la orilla del río en la ciudad. No dice en qué punto. Aléjate de la ribera en los dos lados.",
     "quien": "Cutivalú, en TikTok",
     "url": "https://www.tiktok.com/@cutivalu.pe/video/7724882080286461205",
-    "hasta": "2026-12-30T18:00",
+    "hasta": "2026-12-31T08:00",
     "sig": 1
    },
    {
-    "txt": "Sin confirmación oficial: un video del 29 muestra que el río ya se salió en el fundo Stewart, en Los Ejidos del Norte, al norte de la ciudad. Si vives por ahí, sal ya a una zona alta.",
-    "quien": "Yaku Noticias, en TikTok",
-    "url": "https://www.tiktok.com/@yaku.noticias/video/7724790351550041364",
-    "hasta": "2026-12-30T18:00",
-    "sig": 1
-   },
-   {
-    "txt": "En Medio Piura, el río se desbordó en Lágrimas de Curumuy, según informó Cutivalú el 29.",
-    "quien": "Cutivalú, en TikTok",
-    "url": "https://www.tiktok.com/@cutivalu.pe/video/7724869604098559252",
-    "hasta": "2026-12-30T18:00",
-    "sig": 1
-   },
-   {
-    "txt": "Otro video del 29, también sin confirmar, muestra que el río rebasa en Medio Piura y entra por Olivares y San Fernando.",
-    "quien": "Juan Nunura, periodista, en TikTok",
-    "url": "https://www.tiktok.com/@jnunura/video/7724748816766766357",
-    "hasta": "2026-12-30T18:00",
-    "sig": 1
-   },
-   {
-    "txt": "Sin confirmación oficial: en Castilla, un video publicado el 30 a las 2:10 a. m. muestra casas inundadas en la calle Paita. Avisa que hay estructuras cayéndose. No pases por ahí.",
-    "quien": "El Demócrata, en TikTok",
-    "url": "https://www.tiktok.com/@eldemocrataoficial/video/7724991086300581140",
-    "hasta": "2026-12-30T18:00",
-    "sig": 1
-   },
-   {
-    "txt": "También en Castilla, la lluvia de la madrugada inundó las calles junto a la municipalidad, según Cutivalú. Evita esa zona.",
-    "quien": "Cutivalú, en TikTok",
-    "url": "https://www.tiktok.com/@cutivalu.pe/video/7725005940386221333",
-    "hasta": "2026-12-30T18:00",
-    "sig": 1
-   },
-   {
-    "txt": "El 29 en la mañana, el agua del río entraba por las compuertas al cercado de Castilla y a la avenida Ramón Castilla, según el subprefecto del distrito. No sabemos si sigue.",
-    "quien": "Correo",
-    "url": "https://diariocorreo.pe/edicion/piura/torrencial-lluvia-provoca-inundaciones-en-el-cercado-y-el-mercado-de-castilla-noticia/",
-    "hasta": "2026-12-30T18:00",
-    "sig": 1
-   },
-   {
-    "txt": "El río Chira sigue en rojo, aunque baja: 2,012 m³/s a la 1 p. m. del 30 en el puente Simón Rodríguez, en Amotape. Allí el rojo empieza en 1,300. Aléjate de las riberas.",
-    "quien": "Senamhi, estación Simón Rodríguez. Aviso N.° 2025, hasta la medianoche del miércoles 30",
+    "txt": "El río Chira sigue en rojo, aunque baja: 1,924 m³/s a las 4 p. m. del 30 en el puente Simón Rodríguez, en Amotape. Allí el rojo empieza en 1,300. Aléjate de las riberas.",
+    "quien": "Senamhi, estación Simón Rodríguez. Aviso N.° 2025, hasta las 8 p. m. del jueves 31",
     "url": "https://observatorio.senamhi.gob.pe/avisos/avisos-hidrologicos/71298?stationCode=47E0B1DE",
-    "hasta": "2026-12-30T18:00",
+    "hasta": "2026-12-31T20:00",
     "sig": 1
    }
   ],
@@ -786,19 +765,37 @@
    "t": "2026-12-30T12:00",
    "v": 1939,
    "url": "https://x.com/CoerPiuraRegion/status/2138329673863954436"
+  },
+  {
+   "e": "na",
+   "t": "2026-12-30T14:00",
+   "v": 502,
+   "url": "https://x.com/CoerPiuraRegion/status/2138368983803813898"
+  },
+  {
+   "e": "ta",
+   "t": "2026-12-30T14:00",
+   "v": 1216,
+   "url": "https://x.com/CoerPiuraRegion/status/2138368983803813898"
+  },
+  {
+   "e": "sc",
+   "t": "2026-12-30T14:00",
+   "v": 1887,
+   "url": "https://x.com/CoerPiuraRegion/status/2138368983803813898"
   }
  ],
  "via": {
-  "revisado": "2026-12-30T14:29",
+  "revisado": "2026-12-30T16:26",
   "puntos": [
    {
     "k": "sl",
     "n": "Quebrada Santa Lucía, en La Brea (Panamericana Norte, km 1071 a 1085)",
     "est": "parcial",
-    "txt": "El agua se llevó parte de la pista. Provías habilitó un carril temporal, con paso controlado. A las 9:48 p. m. del 29, Sutran todavía marcaba cortes en La Brea (Piura Virtual)",
-    "cuando": "2026-12-29T13:23",
-    "quien": "La República",
-    "url": "https://larepublica.pe/sociedad/2026/12/29/lluvias-en-piura-destruyen-puentes-provocan-socavones-y-dejan-localidades-aisladas-en-talara-y-tambogrande-1617272"
+    "txt": "Se pasa con restricción en los km 1071 y 1082; en el 1082, por un solo carril. El agua se había llevado parte de la pista",
+    "cuando": "2026-12-30T13:28",
+    "quien": "Sutran, en Piura Virtual",
+    "url": "https://piuravirtual.com/carreteras-cortadas-piura-hoy-miercoles-30-diciembre-2026-chulucanas-sin-paso-lista-sutran/"
    },
    {
     "k": "ch",
@@ -813,19 +810,19 @@
   "aviso": {
    "est": "no",
    "tit": "No hay paso a Máncora",
-   "txt": "Entre Talara y Máncora no hay paso: la quebrada Pariñas se llevó parte del puente. Instalar uno provisional tomaría unas tres semanas, y todavía no se confirma ninguna ruta alterna por tierra. Las empresas suspendieron la venta de pasajes entre Tumbes y Piura, Chiclayo, Trujillo y Lima",
-   "cuando": "2026-12-30T13:20",
-   "quien": "La República",
-   "url": "https://larepublica.pe/sociedad/2026/12/30/pasajeros-viajan-en-botes-para-continuar-su-ruta-entre-piura-y-tumbes-tras-el-colapso-del-puente-parinas-415530",
-   "nota": "Entre Sullana y Talara, en Santa Lucía, el MTC habilitó un carril con paso restringido, pero el mapa de Sutran de las 9:48 p. m. del 29 todavía marcaba cortes en La Brea. También marcaba paso restringido entre Piura y Sullana, en el km 1008.",
+   "txt": "Entre Talara y Máncora no hay paso: la quebrada Pariñas se llevó parte del puente, y a la 1:57 p. m. Sutran mantenía el corte. Poner uno provisional tomaría unas tres semanas, y no se confirma ninguna ruta alterna por tierra. Varias empresas de buses suspendieron sus viajes entre Tumbes y Piura",
+   "cuando": "2026-12-30T15:15",
+   "quien": "Piura Virtual",
+   "url": "https://piuravirtual.com/piura-tumbes-en-lancha-desde-talara-cuanto-cuesta-puente-parinas-cortado-puente-maritimo-marina-30-diciembre-2026/",
+   "nota": "Entre Sullana y Talara, en La Brea, se pasa con restricción en los km 1071 y 1082. También hay paso restringido entre Piura y Sullana, en el km 1008. Así estaba el mapa a la 1:28 p. m. del 30",
    "nq": "Sutran, en Piura Virtual",
-   "nurl": "https://piuravirtual.com/semaforo-piurano-miercoles-30-diciembre-2026/",
-   "nota2": "El Gobierno anunció helicópteros, sobre todo para emergencias de salud, y un buque para personas varadas y productos. La nota, de las 2:25 p. m. del 29, no indica horarios ni puertos.",
-   "nq2": "RPP",
-   "nurl2": "https://rpp.pe/politica/gobierno/keiko-fujimori-anuncia-puente-aereo-y-maritimo-para-rescatar-a-personas-varadas-tras-colapso-del-puente-parinas-noticia-1724873",
-   "nota3": "No subas a un bote sin confirmarlo antes con la Capitanía: la nota no dice si son seguros o están autorizados. Algunos pasajeros cruzan desde el terminal pesquero de Talara hasta Lobitos y El Ñuro por unos S/ 40, y hay denuncias de cobros de hasta S/ 120 entre El Ñuro y Talara",
-   "nq3": "La República",
-   "nurl3": "https://larepublica.pe/sociedad/2026/12/30/pasajeros-viajan-en-botes-para-continuar-su-ruta-entre-piura-y-tumbes-tras-el-colapso-del-puente-parinas-415530"
+   "nurl": "https://piuravirtual.com/carreteras-cortadas-piura-hoy-miercoles-30-diciembre-2026-chulucanas-sin-paso-lista-sutran/",
+   "nota2": "El Gobierno anunció vuelos, sobre todo para emergencias, y el buque B. A. P. Pisco para llevar personas y productos. Hasta las 2:30 p. m. no había fecha, horarios ni forma de inscribirse",
+   "nq2": "Piura Virtual",
+   "nurl2": "https://piuravirtual.com/piura-tumbes-en-lancha-desde-talara-cuanto-cuesta-puente-parinas-cortado-puente-maritimo-marina-30-diciembre-2026/",
+   "nota3": "No subas a una lancha sin confirmarlo antes con la Capitanía de Talara: Piura Virtual no encontró un comunicado oficial que diga cuáles pueden llevar pasajeros. Algunos cruzan de Talara a Lobitos o a El Ñuro por unos S/ 40, y hay denuncias de cobros de hasta S/ 120",
+   "nq3": "Piura Virtual",
+   "nurl3": "https://piuravirtual.com/piura-tumbes-en-lancha-desde-talara-cuanto-cuesta-puente-parinas-cortado-puente-maritimo-marina-30-diciembre-2026/"
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "revisado": "2026-12-30T14:29",
+ "revisado": "2026-12-30T16:26",
  "tot": [
   {
    "n": "Al menos 7",
@@ -34,10 +34,10 @@
    ],
    "g": 3,
    "n": "Cercado, mercado y avenida Ramón Castilla, en Castilla",
-   "t": "Inundados por la lluvia y porque el agua del río entra por las compuertas. Las dos motobombas de la calle Piura no alcanzan, según el subprefecto del distrito.",
-   "f": "2026-12-29",
-   "q": "Subprefecto de Castilla, en Correo",
-   "url": "https://diariocorreo.pe/edicion/piura/torrencial-lluvia-provoca-inundaciones-en-el-cercado-y-el-mercado-de-castilla-noticia/",
+   "t": "Inundados por la lluvia y porque el agua del río entraba por las compuertas (Correo, 29). El Ministerio de Defensa anunció el 30 seis motobombas: dos para el cruce de las avenidas Piura y Tacna, dos para Chiclayito y dos para San Antonio. No dijo desde cuándo funcionarán. El 29, la Municipalidad informó que su motobomba de la avenida Tacna ya trabaja.",
+   "f": "2026-12-30",
+   "q": "Ministerio de Defensa, en Piura Virtual",
+   "url": "https://piuravirtual.com/motobombas-castilla-seis-avenida-piura-tacna-chiclayito-san-antonio-mindef-anin-30-diciembre-2026/",
    "o": "of"
   },
   {
@@ -49,10 +49,10 @@
    ],
    "g": 4,
    "n": "Carretera Sullana–Tambogrande, km 1054",
-   "t": "Sin paso: la pista se perdió por completo. En el km 1052, en la quebrada Santa Rosa, hay otra alerta que dice que la vía está interrumpida.",
-   "f": "2026-12-29",
+   "t": "Sin paso en dos puntos, los km 1052 y 1054, según el mapa de la 1:28 p. m. Uno es la quebrada Santa Rosa.",
+   "f": "2026-12-30",
    "q": "Sutran, en Piura Virtual",
-   "url": "https://piuravirtual.com/carreteras-cortadas-piura-hoy-martes-29-diciembre-2026-lista-sutran-donde-no-hay-paso/",
+   "url": "https://piuravirtual.com/carreteras-cortadas-piura-hoy-miercoles-30-diciembre-2026-chulucanas-sin-paso-lista-sutran/",
    "o": "of"
   },
   {
@@ -95,7 +95,7 @@
    ],
    "g": 4,
    "n": "Accesos a Tambogrande",
-   "t": "Según el alcalde, están bloqueadas las vías a Sullana, Chulucanas y Piura. Advirtió que el distrito iba a quedar aislado. El 29, Sutran marcaba paso restringido hacia Chulucanas.",
+   "t": "Según el alcalde, están bloqueadas las vías a Sullana, Chulucanas y Piura. A la 1:28 p. m., Sutran también marcaba sin paso las de Sullana y Chulucanas (Piura Virtual).",
    "f": "2026-12-30",
    "q": "Alcalde, en El Comercio",
    "url": "https://elcomercio.pe/lima/sucesos/el-pais-en-riesgo-de-conexion-22-puntos-interrumpidos-en-la-red-vial-nacional-y-tumbes-quedo-aislado-noticia/",
@@ -360,10 +360,10 @@
    ],
    "g": 4,
    "n": "Puente Quiroz, carretera a Suyo y Ecuador",
-   "t": "Sin paso en el km 1136, por la crecida del río Quiroz. El río arrasó el puente (Andina, 8 de diciembre). Al 18, Provías instalaba uno modular y no había fecha para abrir (Walac).",
-   "f": "2026-12-29",
+   "t": "Sin paso en el km 1136, en el puente sobre el río Quiroz. El río lo arrasó (Andina, 8 de diciembre). Al 18, Provías instalaba uno modular y no había fecha para abrir (Walac).",
+   "f": "2026-12-30",
    "q": "Sutran, en Piura Virtual",
-   "url": "https://piuravirtual.com/carreteras-cortadas-piura-hoy-martes-29-diciembre-2026-lista-sutran-donde-no-hay-paso/",
+   "url": "https://piuravirtual.com/carreteras-cortadas-piura-hoy-miercoles-30-diciembre-2026-chulucanas-sin-paso-lista-sutran/",
    "o": "of",
    "r": [
     "suy"
@@ -378,10 +378,10 @@
    ],
    "g": 2,
    "n": "Carretera a Huancabamba, en Canchaque",
-   "t": "Paso restringido en el km 85. El 28 fue por un deslizamiento.",
-   "f": "2026-12-29",
+   "t": "Paso restringido en el km 85.",
+   "f": "2026-12-30",
    "q": "Sutran, en Piura Virtual",
-   "url": "https://piuravirtual.com/carreteras-cortadas-piura-hoy-martes-29-diciembre-2026-lista-sutran-donde-no-hay-paso/",
+   "url": "https://piuravirtual.com/carreteras-cortadas-piura-hoy-miercoles-30-diciembre-2026-chulucanas-sin-paso-lista-sutran/",
    "o": "of"
   },
   {
@@ -391,12 +391,12 @@
    "k": [
     "via"
    ],
-   "g": 2,
-   "n": "Carreteras en Chulucanas",
-   "t": "Paso restringido en los km 16, 27 y 30 de la vía Tambogrande–Chulucanas–Morropón.",
-   "f": "2026-12-29",
+   "g": 4,
+   "n": "Carretera Tambogrande–Chulucanas, en la quebrada Sol Sol",
+   "t": "Sin paso desde el mediodía del 30: el agua dañó la pista entre los km 27 y 28. En los km 16 y 30 el paso está restringido.",
+   "f": "2026-12-30",
    "q": "Sutran, en Piura Virtual",
-   "url": "https://piuravirtual.com/carreteras-cortadas-piura-hoy-martes-29-diciembre-2026-lista-sutran-donde-no-hay-paso/",
+   "url": "https://piuravirtual.com/carreteras-cortadas-piura-hoy-miercoles-30-diciembre-2026-chulucanas-sin-paso-lista-sutran/",
    "o": "of"
   },
   {
@@ -671,11 +671,11 @@
    ],
    "g": 3,
    "n": "Quebrada Santa Lucía, Panamericana entre Sullana y Talara",
-   "t": "El agua se llevó parte de la pista. Provías habilitó un carril temporal, con paso controlado. A las 9:48 p. m., el mapa de Sutran todavía marcaba cortes en La Brea (Piura Virtual).",
-   "f": "2026-12-29",
-   "q": "La República",
-   "url": "https://larepublica.pe/sociedad/2026/12/29/lluvias-en-piura-destruyen-puentes-provocan-socavones-y-dejan-localidades-aisladas-en-talara-y-tambogrande-1617272",
-   "o": "pr"
+   "t": "El agua se llevó parte de la pista. Se pasa con restricción en los km 1071 y 1082; en el 1082, por un solo carril. Mapa de la 1:28 p. m.",
+   "f": "2026-12-30",
+   "q": "Sutran, en Piura Virtual",
+   "url": "https://piuravirtual.com/carreteras-cortadas-piura-hoy-miercoles-30-diciembre-2026-chulucanas-sin-paso-lista-sutran/",
+   "o": "of"
   },
   {
    "u": [
@@ -766,10 +766,10 @@
    ],
    "g": 2,
    "n": "Carretera Paimas–Ayabaca, km 5, 7 y 15",
-   "t": "Paso restringido en tres quebradas: Saucha, Higuerón y Culqui. El 28 la cortaron.",
-   "f": "2026-12-29",
+   "t": "Paso restringido en tres quebradas.",
+   "f": "2026-12-30",
    "q": "Sutran, en Piura Virtual",
-   "url": "https://piuravirtual.com/carreteras-cortadas-piura-hoy-martes-29-diciembre-2026-lista-sutran-donde-no-hay-paso/",
+   "url": "https://piuravirtual.com/carreteras-cortadas-piura-hoy-miercoles-30-diciembre-2026-chulucanas-sin-paso-lista-sutran/",
    "o": "of"
   },
   {
@@ -779,12 +779,12 @@
    "k": [
     "via"
    ],
-   "g": 4,
+   "g": 2,
    "n": "Carretera a Canchaque y Huancabamba, km 53, en Salitral (Morropón)",
-   "t": "Sin paso: se desbordó el río Serrán. Más atrás, en Río Seco, km 29, y en Buenos Aires, km 31, el paso estaba restringido.",
-   "f": "2026-12-29",
+   "t": "En el km 53 ya se puede pasar. Más atrás, en Buenos Aires, km 29 y 31, el paso está restringido. Mapa de la 1:28 p. m.: con la lluvia puede cambiar.",
+   "f": "2026-12-30",
    "q": "Sutran, en Piura Virtual",
-   "url": "https://piuravirtual.com/carreteras-cortadas-piura-hoy-martes-29-diciembre-2026-lista-sutran-donde-no-hay-paso/",
+   "url": "https://piuravirtual.com/carreteras-cortadas-piura-hoy-miercoles-30-diciembre-2026-chulucanas-sin-paso-lista-sutran/",
    "o": "of",
    "r": [
     "hua"
@@ -799,10 +799,10 @@
    ],
    "g": 2,
    "n": "Carretera en Huarmaca",
-   "t": "En el km 19, el mapa de Sutran marca paso restringido, pero el texto de la alerta dice que está interrumpido. Confirma antes de salir.",
-   "f": "2026-12-29",
+   "t": "Paso restringido en el km 19 de la vía Olmos–Huarmaca, por lodo y piedras.",
+   "f": "2026-12-30",
    "q": "Sutran, en Piura Virtual",
-   "url": "https://piuravirtual.com/carreteras-cortadas-piura-hoy-martes-29-diciembre-2026-lista-sutran-donde-no-hay-paso/",
+   "url": "https://piuravirtual.com/carreteras-cortadas-piura-hoy-miercoles-30-diciembre-2026-chulucanas-sin-paso-lista-sutran/",
    "o": "of"
   },
   {
@@ -861,7 +861,7 @@
    ],
    "g": 2,
    "n": "Barrio Sur de Tambogrande",
-   "t": "Más de 50 casas afectadas por el agua del río.",
+   "t": "Más de 50 casas afectadas por el agua del río. El 30, Correo informó que la inundación afecta las calles Tacna y Huancabamba y que la corriente movió un poste de alta tensión. No te acerques a los postes ni a los cables.",
    "f": "2026-12-29",
    "q": "DSN",
    "url": "https://dsn.pe/rio-piura-se-desbordo-e-inundo-viviendas-alertan-por-nueva-crecida-hoy-29-de-diciembre-video/",
@@ -876,27 +876,11 @@
    ],
    "g": 4,
    "n": "Carretera Tambogrande–Piura, en Locuto",
-   "t": "Sin paso hacia Piura: el agua del río inundó la carretera.",
+   "t": "Sin paso hacia Piura: el agua del río inundó la carretera. El 30, Correo informó que el desborde en Locuto dejó aislado al distrito de Tambogrande.",
    "f": "2026-12-29",
    "q": "Infobae",
    "url": "https://www.infobae.com/peru/2026/12/29/lluvias-en-piura-dejan-aislada-a-talara-colapsa-puente-parinas-y-dos-quebradas-bloquean-la-panamericana-norte/",
    "o": "pr"
-  },
-  {
-   "u": [
-    "200111",
-    "200114"
-   ],
-   "k": [
-    "via"
-   ],
-   "g": 2,
-   "n": "Carretera Las Lomas–Tambogrande, km 27",
-   "t": "Paso restringido: se desbordó un río. Es una alerta de las 8:40 a. m.",
-   "f": "2026-12-29",
-   "q": "Sutran, en Piura Virtual",
-   "url": "https://piuravirtual.com/carreteras-cortadas-piura-hoy-martes-29-diciembre-2026-lista-sutran-donde-no-hay-paso/",
-   "o": "of"
   },
   {
    "u": [
@@ -1075,10 +1059,10 @@
    ],
    "g": 2,
    "n": "El Indio, en Castilla",
-   "t": "Otra vez con calles inundadas por la lluvia, según un video publicado a las 2:18 p. m.",
-   "f": "2026-12-29",
-   "q": "Vecino, en TikTok",
-   "url": "https://www.tiktok.com/@_/video/7724807562251783431",
+   "t": "Sigue con calles inundadas y sin drenaje, según un video publicado a las 11:04 a. m.",
+   "f": "2026-12-30",
+   "q": "Vecina, en TikTok",
+   "url": "https://www.tiktok.com/@_/video/7725128584620182792",
    "o": "re"
   },
   {
@@ -1433,6 +1417,112 @@
    "f": "2026-12-29",
    "q": "RPP, en 9R Noticias",
    "url": "https://9rnoticias.com/rio-piura-caudal-29-diciembre/",
+   "o": "pr"
+  },
+  {
+   "u": [
+    "200101",
+    "200114"
+   ],
+   "k": [
+    "cal"
+   ],
+   "g": 3,
+   "n": "Cultivos del Medio Piura",
+   "t": "El río se salió e inundó unas 600 hectáreas de banano, limón y otros cultivos en diez sectores, según los agricultores: Ejidos del Norte, La Mariposa, Ejidos de Huan, La Palma, El Molino, Santa Sara, El Cerezal, San Juan de Curumuy, Lágrimas de Curumuy y Olivares–San Fernando.",
+   "f": "2026-12-30",
+   "q": "La República",
+   "url": "https://larepublica.pe/sociedad/2026/12/30/rio-piura-se-desborda-y-afecta-600-hectareas-de-cultivos-agricultores-reportan-perdidas-de-mas-de-s10-millones-2177130",
+   "o": "pr"
+  },
+  {
+   "u": [
+    "200104"
+   ],
+   "k": [
+    "cal"
+   ],
+   "g": 3,
+   "n": "Tacalá, en Castilla",
+   "t": "La lluvia abrió huecos de más de 1.5 metros y dejó cables a la vista. Según el noticiero, hay casas a punto de caerse. No te acerques a los cables: pueden tener corriente.",
+   "f": "2026-12-30",
+   "q": "América Noticias, en TikTok",
+   "url": "https://www.tiktok.com/@americanoticias/video/7725163358328016136",
+   "o": "pr"
+  },
+  {
+   "u": [
+    "200104"
+   ],
+   "k": [
+    "cal"
+   ],
+   "g": 2,
+   "n": "Canal junto a La Primavera, en Castilla",
+   "t": "Un vecino advierte que, si sigue lloviendo, el canal podría romperse, inundar Víctor Raúl y debilitar el puente. Pide que lo inspeccionen. Es una advertencia, no un daño confirmado. Video de las 2:29 p. m.",
+   "f": "2026-12-30",
+   "q": "Vecino, en TikTok",
+   "url": "https://www.tiktok.com/@_/video/7725181408456543496",
+   "o": "re"
+  },
+  {
+   "u": [
+    "200304"
+   ],
+   "k": [
+    "via"
+   ],
+   "g": 2,
+   "n": "Pampa Larga, en Huarmaca",
+   "t": "La quebrada Sábila obliga a los pobladores a cruzar con un sistema artesanal de cables. Piden a las autoridades una solución urgente.",
+   "f": "2026-12-30",
+   "q": "Correo",
+   "url": "https://diariocorreo.pe/edicion/piura/lluvias-destruyen-carreteras-y-colapsan-puentes-en-piura-noticia/",
+   "o": "pr"
+  },
+  {
+   "u": [
+    "200601"
+   ],
+   "k": [
+    "cas"
+   ],
+   "g": 2,
+   "n": "Villa Primavera, junto a la carretera Sullana–Paita, en Sullana",
+   "t": "El agua entró a varias casas.",
+   "f": "2026-12-30",
+   "q": "Correo",
+   "url": "https://diariocorreo.pe/edicion/piura/lluvias-destruyen-carreteras-y-colapsan-puentes-en-piura-noticia/",
+   "o": "pr"
+  },
+  {
+   "u": [
+    "200108"
+   ],
+   "k": [
+    "cal"
+   ],
+   "g": 2,
+   "n": "Villa Chatito, en El Tallán",
+   "t": "Se desbordó el dren 1308 y quedaron grietas que preocupan a los vecinos.",
+   "f": "2026-12-30",
+   "q": "Correo",
+   "url": "https://diariocorreo.pe/edicion/piura/lluvias-destruyen-carreteras-y-colapsan-puentes-en-piura-noticia/",
+   "o": "pr"
+  },
+  {
+   "u": [
+    "200111"
+   ],
+   "k": [
+    "mer"
+   ],
+   "g": 2,
+   "n": "Mercado de Las Lomas",
+   "t": "Más de cien comerciantes denunciaron que la inundación afecta sus puestos.",
+   "f": "2026-12-30",
+   "q": "Correo",
+   "url": "https://diariocorreo.pe/edicion/piura/lluvias-destruyen-carreteras-y-colapsan-puentes-en-piura-noticia/",
    "o": "pr"
   }
  ],
