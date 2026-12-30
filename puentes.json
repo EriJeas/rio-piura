@@ -1,5 +1,5 @@
 {
- "revisado": "2026-12-30T00:24",
+ "revisado": "2026-12-30T03:23",
  "nota": "Cáceres reabrió solo para peatones; Sánchez Cerro sigue cerrado para todos",
  "puentes": [
   {
@@ -90,6 +90,13 @@
     "txt": "Otro video del 29, también sin confirmar, muestra que el río rebasa en Medio Piura y entra por Olivares y San Fernando.",
     "quien": "Juan Nunura, periodista, en TikTok",
     "url": "https://www.tiktok.com/@jnunura/video/7724748816766766357",
+    "hasta": "2026-12-30T18:00",
+    "sig": 1
+   },
+   {
+    "txt": "Sin confirmación oficial: en Castilla, un video publicado el 30 a las 2:10 a. m. muestra casas inundadas en la calle Paita. Avisa que hay estructuras cayéndose. No pases por ahí.",
+    "quien": "El Demócrata, en TikTok",
+    "url": "https://www.tiktok.com/@eldemocrataoficial/video/7724991086300581140",
     "hasta": "2026-12-30T18:00",
     "sig": 1
    },
@@ -590,10 +597,28 @@
    "t": "2026-12-29T22:00",
    "v": 2029,
    "url": "https://x.com/CoerPiuraRegion/status/2138120267792519392"
+  },
+  {
+   "e": "na",
+   "t": "2026-12-30T00:00",
+   "v": 485,
+   "url": "https://x.com/CoerPiuraRegion/status/2138148804125659545"
+  },
+  {
+   "e": "ta",
+   "t": "2026-12-30T00:00",
+   "v": 532,
+   "url": "https://x.com/CoerPiuraRegion/status/2138148804125659545"
+  },
+  {
+   "e": "sc",
+   "t": "2026-12-30T00:00",
+   "v": 2033,
+   "url": "https://x.com/CoerPiuraRegion/status/2138148804125659545"
   }
  ],
  "via": {
-  "revisado": "2026-12-30T00:24",
+  "revisado": "2026-12-30T03:23",
   "puntos": [
    {
     "k": "sl",
