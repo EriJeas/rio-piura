@@ -1,5 +1,5 @@
 {
- "revisado": "2026-12-30T10:22",
+ "revisado": "2026-12-30T12:27",
  "tot": [
   {
    "n": "Al menos 7",
@@ -1250,6 +1250,52 @@
    "q": "Usuario, en TikTok",
    "url": "https://www.tiktok.com/@_/video/7725089642676096263",
    "o": "re"
+  },
+  {
+   "u": [
+    "200104"
+   ],
+   "k": [
+    "cas",
+    "ser"
+   ],
+   "g": 3,
+   "n": "Miraflores (calle 21) y Monterrico, en Castilla",
+   "t": "Casas inundadas y desagües colapsados. Los vecinos piden motobombas para sacar el agua y dicen que varios primeros pisos quedaron inhabitables.",
+   "f": "2026-12-30",
+   "q": "Vecinos, en Walac Noticias (TikTok)",
+   "url": "https://www.tiktok.com/@walacnoticias/video/7725123783903743233",
+   "o": "re"
+  },
+  {
+   "u": [
+    "200111"
+   ],
+   "k": [
+    "pue"
+   ],
+   "g": 4,
+   "n": "Puente Potrerillo, en Las Lomas",
+   "t": "Colapsó por las lluvias y afecta el tránsito por ese sector.",
+   "f": "2026-12-30",
+   "q": "Perú21",
+   "url": "https://peru21.pe/peru/intensas-lluvias-aislan-piura-de-tumbes-y-golpean-sus-principales-vias/",
+   "o": "pr"
+  },
+  {
+   "u": [
+    "200104"
+   ],
+   "k": [
+    "cal"
+   ],
+   "g": 2,
+   "n": "Avenida Guillermo Irazola, en Castilla",
+   "t": "Quedó inundada y era difícil pasar en vehículo o a pie. Una cisterna quedó varada en la vía. No sabemos si sigue así.",
+   "f": "2026-12-29",
+   "q": "Walac Noticias, en TikTok",
+   "url": "https://www.tiktok.com/@walacnoticias/video/7724744204479368469",
+   "o": "pr"
   }
  ],
  "fuera": [

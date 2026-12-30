@@ -1,11 +1,11 @@
 {
- "revisado": "2026-12-30T10:22",
- "nota": "Infobae da por cerrado Cáceres también a pie; Sol TV dice que ese cierre se postergó. Sánchez Cerro sigue cerrado para todos",
+ "revisado": "2026-12-30T12:27",
+ "nota": "Infobae y Exitosa dan por cerrado Cáceres también a pie; Sol TV dice que ese cierre se postergó. Perú21 informó que Eguiguren y Bolognesi seguían habilitados",
  "puentes": [
   {
    "n": "Cáceres",
    "est": "cerrado",
-   "txt": "Infobae informó el 30 que está cerrado para vehículos y peatones. Sol TV dice que el cierre a pie se postergó. Ante la duda, no cruces",
+   "txt": "Infobae y Exitosa informaron el 30 que está cerrado para vehículos y peatones. Sol TV dice que el cierre a pie se postergó. Ante la duda, no cruces",
    "cuando": "2026-12-30T09:10",
    "quien": "Infobae",
    "url": "https://www.infobae.com/peru/2026/12/30/piura-permanece-bajo-el-agua-tras-mas-de-15-horas-de-lluvias-y-crece-la-alerta-por-el-rio/",
@@ -14,10 +14,10 @@
   {
    "n": "Eguiguren",
    "est": "abierto",
-   "txt": "Estaba abierto a vehículos y a pie. Puede cerrar en cualquier momento",
-   "cuando": "2026-12-29T09:03",
+   "txt": "Perú21 informó que seguía habilitado. Puede cerrar en cualquier momento",
+   "cuando": "2026-12-30T07:05",
    "quien": "Perú21",
-   "url": "https://peru21.pe/peru/crecida-del-rio-piura-cierra-puentes-sanchez-cerro-y-caceres/",
+   "url": "https://peru21.pe/peru/intensas-lluvias-aislan-piura-de-tumbes-y-golpean-sus-principales-vias/",
    "rojo": false
   },
   {
@@ -42,10 +42,10 @@
   {
    "n": "Bolognesi",
    "est": "abierto",
-   "txt": "Estaba abierto a vehículos y a pie. Puede cerrar en cualquier momento",
-   "cuando": "2026-12-29T09:03",
+   "txt": "Perú21 informó que seguía habilitado. Puede cerrar en cualquier momento",
+   "cuando": "2026-12-30T07:05",
    "quien": "Perú21",
-   "url": "https://peru21.pe/peru/crecida-del-rio-piura-cierra-puentes-sanchez-cerro-y-caceres/",
+   "url": "https://peru21.pe/peru/intensas-lluvias-aislan-piura-de-tumbes-y-golpean-sus-principales-vias/",
    "rojo": true
   }
  ],
@@ -69,6 +69,13 @@
     "quien": "Senamhi, en Piura Virtual",
     "url": "https://piuravirtual.com/rio-piura-crecida-hacia-bajo-piura-cura-mori-sin-hora-oficial-miercoles-30-diciembre-2026/",
     "hasta": "2026-12-30T20:00",
+    "sig": 1
+   },
+   {
+    "txt": "En Castilla, vecinos de Miraflores (calle 21) y Monterrico reportan casas inundadas y desagües colapsados. Dicen que varios primeros pisos quedaron inhabitables. No entres a esas zonas mientras haya agua.",
+    "quien": "Walac Noticias, en TikTok, 30 de diciembre",
+    "url": "https://www.tiktok.com/@walacnoticias/video/7725123783903743233",
+    "hasta": "2026-12-31T08:00",
     "sig": 1
    },
    {
@@ -121,7 +128,7 @@
     "sig": 1
    },
    {
-    "txt": "El río Chira también sigue en rojo, aunque baja: 2,102 m³/s a las 9 a. m. del 30 en el puente Simón Rodríguez, en Amotape. Allí el rojo empieza en 1,300. Aléjate de las riberas.",
+    "txt": "El río Chira también sigue en rojo, aunque baja: 2,063 m³/s a las 11 a. m. del 30 en el puente Simón Rodríguez, en Amotape. Allí el rojo empieza en 1,300. Aléjate de las riberas.",
     "quien": "Senamhi, estación Simón Rodríguez. Aviso N.° 2025, hasta la medianoche del miércoles 30",
     "url": "https://observatorio.senamhi.gob.pe/avisos/avisos-hidrologicos/71298?stationCode=47E0B1DE",
     "hasta": "2026-12-30T18:00",
@@ -736,10 +743,28 @@
    "t": "2026-12-30T09:00",
    "v": 2056,
    "url": "https://x.com/CoerPiuraRegion/status/2138283224291774668"
+  },
+  {
+   "e": "na",
+   "t": "2026-12-30T10:00",
+   "v": 714,
+   "url": "https://x.com/CoerPiuraRegion/status/2138318941990580721"
+  },
+  {
+   "e": "ta",
+   "t": "2026-12-30T10:00",
+   "v": 1130,
+   "url": "https://x.com/CoerPiuraRegion/status/2138318941990580721"
+  },
+  {
+   "e": "sc",
+   "t": "2026-12-30T10:00",
+   "v": 2037,
+   "url": "https://x.com/CoerPiuraRegion/status/2138318941990580721"
   }
  ],
  "via": {
-  "revisado": "2026-12-30T10:22",
+  "revisado": "2026-12-30T12:27",
   "puntos": [
    {
     "k": "sl",
