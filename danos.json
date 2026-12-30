@@ -1,5 +1,5 @@
 {
- "revisado": "2026-12-30T12:27",
+ "revisado": "2026-12-30T14:29",
  "tot": [
   {
    "n": "Al menos 7",
@@ -830,11 +830,11 @@
    ],
    "g": 4,
    "n": "Puente Pariñas, Panamericana entre Talara y Máncora",
-   "t": "Sin paso: la quebrada Pariñas se llevó parte del puente. Instalar uno modular tomaría 21 días, y el Ministerio de Transportes todavía evalúa una ruta alterna.",
+   "t": "Sin paso: la quebrada Pariñas se llevó parte del puente. Instalar uno provisional tomaría unas tres semanas. Todavía no se confirma ninguna ruta alterna por tierra.",
    "f": "2026-12-30",
-   "q": "El Comercio",
-   "url": "https://elcomercio.pe/lima/sucesos/el-pais-en-riesgo-de-conexion-22-puntos-interrumpidos-en-la-red-vial-nacional-y-tumbes-quedo-aislado-noticia/",
-   "o": "of"
+   "q": "La República",
+   "url": "https://larepublica.pe/sociedad/2026/12/30/pasajeros-viajan-en-botes-para-continuar-su-ruta-entre-piura-y-tumbes-tras-el-colapso-del-puente-parinas-415530",
+   "o": "pr"
   },
   {
    "u": [
@@ -1295,6 +1295,144 @@
    "f": "2026-12-29",
    "q": "Walac Noticias, en TikTok",
    "url": "https://www.tiktok.com/@walacnoticias/video/7724744204479368469",
+   "o": "pr"
+  },
+  {
+   "u": [
+    "200104"
+   ],
+   "k": [
+    "cal",
+    "cas"
+   ],
+   "g": 2,
+   "n": "Calle Pachacútec, en Castilla",
+   "t": "Inundada cerca de la iglesia San Martín. Los vecinos piden motobombas y ayuda para evacuar a las familias.",
+   "f": "2026-12-30",
+   "q": "Vecinos, en Walac Noticias (TikTok)",
+   "url": "https://www.tiktok.com/@walacnoticias/video/7725117482364701958",
+   "o": "re"
+  },
+  {
+   "u": [
+    "200104"
+   ],
+   "k": [
+    "cas"
+   ],
+   "g": 2,
+   "n": "Ciudad del Niño, cuarta etapa, en Castilla",
+   "t": "Casas inundadas por la lluvia. Los vecinos piden motobombas.",
+   "f": "2026-12-30",
+   "q": "Vecinos, en Walac Noticias (TikTok)",
+   "url": "https://www.tiktok.com/@walacnoticias/video/7725111928653155592",
+   "o": "re"
+  },
+  {
+   "u": [
+    "200104"
+   ],
+   "k": [
+    "cas",
+    "ser"
+   ],
+   "g": 2,
+   "n": "Cossío del Pomar, en Castilla",
+   "t": "Una fuga de agua y un buzón de desagüe desbordado formaron una laguna que afecta a las casas.",
+   "f": "2026-12-30",
+   "q": "Walac Noticias, en TikTok",
+   "url": "https://www.tiktok.com/@walacnoticias/video/7725131971974040833",
+   "o": "pr"
+  },
+  {
+   "u": [
+    "200104"
+   ],
+   "k": [
+    "cal"
+   ],
+   "g": 2,
+   "n": "Los Libertadores, junto a Villa Chulucanas, en Castilla",
+   "t": "Agua acumulada. Los vecinos piden maquinaria pesada porque las motobombas ya no alcanzan.",
+   "f": "2026-12-30",
+   "q": "Vecinos, en Walac Noticias (TikTok)",
+   "url": "https://www.tiktok.com/@walacnoticias/video/7725147216335228167",
+   "o": "re"
+  },
+  {
+   "u": [
+    "200105"
+   ],
+   "k": [
+    "cas"
+   ],
+   "g": 2,
+   "n": "Caserío Simbilá, calle Los Pinos, en Catacaos",
+   "t": "Vecinos dicen que hay varias familias afectadas por la lluvia y que todavía no reciben ayuda.",
+   "f": "2026-12-30",
+   "q": "Vecinos, en Walac Noticias (TikTok)",
+   "url": "https://www.tiktok.com/@walacnoticias/video/7725119271621168392",
+   "o": "re"
+  },
+  {
+   "u": [
+    "200401"
+   ],
+   "k": [
+    "cas"
+   ],
+   "g": 2,
+   "n": "Villa Batanes, en Chulucanas",
+   "t": "La lluvia inundó entre 450 y 500 casas. Un vecino dice que los drenes no alcanzan para sacar el agua.",
+   "f": "2026-12-30",
+   "q": "RPP, en TikTok",
+   "url": "https://www.tiktok.com/@rppnoticias/video/7725142415245380871",
+   "o": "pr"
+  },
+  {
+   "u": [
+    "200101"
+   ],
+   "k": [
+    "cal"
+   ],
+   "g": 2,
+   "n": "Miraflores Country Club, en Piura",
+   "t": "Un canal se desbordó, no el río, e inundó varias calles. Los vecinos advierten que puede haber aguas de desagüe.",
+   "f": "2026-12-30",
+   "q": "Vecinos, en Walac Noticias (TikTok)",
+   "url": "https://www.tiktok.com/@walacnoticias/video/7725106820490005767",
+   "o": "re"
+  },
+  {
+   "u": [
+    "200402",
+    "200404"
+   ],
+   "k": [
+    "cal"
+   ],
+   "g": 2,
+   "n": "Buenos Aires y La Matanza, provincia de Morropón",
+   "t": "La lluvia de la noche del 29 y la madrugada del 30 inundó zonas urbanas y terrenos de cultivo.",
+   "f": "2026-12-30",
+   "q": "La República",
+   "url": "https://larepublica.pe/sociedad/2026/12/30/piura-soportara-lluvias-extremas-en-ano-nuevo-chulucanas-registra-mas-de-210-litros-de-agua-por-m-y-senamhi-activa-alerta-roja-2031690",
+   "o": "pr"
+  },
+  {
+   "u": [
+    "200114"
+   ],
+   "k": [
+    "cas"
+   ],
+   "g": 2,
+   "n": "Familias afectadas en Tambogrande",
+   "t": "El río entró a las casas en Navidad. Cerca de mil familias estaban afectadas al 29, según RPP.",
+   "f": "2026-12-29",
+   "q": "RPP, en 9R Noticias",
+   "url": "https://9rnoticias.com/rio-piura-caudal-29-diciembre/",
    "o": "pr"
   }
  ],
