@@ -1,16 +1,15 @@
 {
- "revisado": "2026-12-30T08:27",
- "nota": "Cáceres reabrió solo para peatones; Sánchez Cerro sigue cerrado para todos",
+ "revisado": "2026-12-30T10:22",
+ "nota": "Infobae da por cerrado Cáceres también a pie; Sol TV dice que ese cierre se postergó. Sánchez Cerro sigue cerrado para todos",
  "puentes": [
   {
    "n": "Cáceres",
-   "est": "parcial",
-   "txt": "Reabrió solo para peatones. Los vehículos todavía no pueden pasar",
-   "cuando": "2026-12-29T19:46",
-   "quien": "Radio Cutivalú, en Piura Virtual",
-   "url": "https://piuravirtual.com/puentes-sanchez-cerro-caceres-cerrados-piura-martes-29-diciembre-2026/",
-   "rojo": true,
-   "act": "pie"
+   "est": "cerrado",
+   "txt": "Infobae informó el 30 que está cerrado para vehículos y peatones. Sol TV dice que el cierre a pie se postergó. Ante la duda, no cruces",
+   "cuando": "2026-12-30T09:10",
+   "quien": "Infobae",
+   "url": "https://www.infobae.com/peru/2026/12/30/piura-permanece-bajo-el-agua-tras-mas-de-15-horas-de-lluvias-y-crece-la-alerta-por-el-rio/",
+   "rojo": true
   },
   {
    "n": "Eguiguren",
@@ -66,6 +65,13 @@
     "sig": 1
    },
    {
+    "txt": "En el Bajo Piura, las crecidas ya causaron desbordes que afectaron cultivos y poblados, confirmó el 30 un especialista de Senamhi. No precisó dónde. Lo más alto que pasó por la ciudad, a las 4 a. m., va hacia allá y no hay hora oficial de llegada: no esperes una hora para salir.",
+    "quien": "Senamhi, en Piura Virtual",
+    "url": "https://piuravirtual.com/rio-piura-crecida-hacia-bajo-piura-cura-mori-sin-hora-oficial-miercoles-30-diciembre-2026/",
+    "hasta": "2026-12-30T20:00",
+    "sig": 1
+   },
+   {
     "txt": "Sin confirmación oficial: un video que Cutivalú publicó el 29 a las 7:07 p. m. muestra que siguen cayendo losas de la pared de concreto que protege la orilla del río en la ciudad. No dice en qué punto. Aléjate de la ribera en los dos lados.",
     "quien": "Cutivalú, en TikTok",
     "url": "https://www.tiktok.com/@cutivalu.pe/video/7724882080286461205",
@@ -115,7 +121,7 @@
     "sig": 1
    },
    {
-    "txt": "El río Chira también sigue en rojo, aunque baja: 2,141 m³/s a las 8 a. m. del 30 en el puente Simón Rodríguez, en Amotape. Allí el rojo empieza en 1,300. Aléjate de las riberas.",
+    "txt": "El río Chira también sigue en rojo, aunque baja: 2,102 m³/s a las 9 a. m. del 30 en el puente Simón Rodríguez, en Amotape. Allí el rojo empieza en 1,300. Aléjate de las riberas.",
     "quien": "Senamhi, estación Simón Rodríguez. Aviso N.° 2025, hasta la medianoche del miércoles 30",
     "url": "https://observatorio.senamhi.gob.pe/avisos/avisos-hidrologicos/71298?stationCode=47E0B1DE",
     "hasta": "2026-12-30T18:00",
@@ -132,27 +138,27 @@
    "url": "https://eltiempo.pe/local/rio-piura-supera-los-1-000-m%C2%B3-s-en-el-puente-sanchez-cerro-y-mantiene-en-alerta-a-la-region/"
   },
   {
-   "e": "ta",
-   "t": "2026-12-26T08:00",
-   "v": 855.2,
-   "url": "https://eltiempo.pe/local/rio-piura-supera-los-1-000-m%C2%B3-s-en-el-puente-sanchez-cerro-y-mantiene-en-alerta-a-la-region/"
-  },
-  {
-   "e": "ta",
-   "t": "2026-12-26T10:00",
-   "v": 830,
-   "url": "https://eltiempo.pe/local/rio-piura-supera-los-1-000-m%C2%B3-s-en-el-puente-sanchez-cerro-y-mantiene-en-alerta-a-la-region/"
-  },
-  {
    "e": "sc",
    "t": "2026-12-26T06:00",
    "v": 946,
    "url": "https://eltiempo.pe/local/rio-piura-supera-los-1-000-m%C2%B3-s-en-el-puente-sanchez-cerro-y-mantiene-en-alerta-a-la-region/"
   },
   {
+   "e": "ta",
+   "t": "2026-12-26T08:00",
+   "v": 855.2,
+   "url": "https://eltiempo.pe/local/rio-piura-supera-los-1-000-m%C2%B3-s-en-el-puente-sanchez-cerro-y-mantiene-en-alerta-a-la-region/"
+  },
+  {
    "e": "sc",
    "t": "2026-12-26T08:00",
    "v": 986,
+   "url": "https://eltiempo.pe/local/rio-piura-supera-los-1-000-m%C2%B3-s-en-el-puente-sanchez-cerro-y-mantiene-en-alerta-a-la-region/"
+  },
+  {
+   "e": "ta",
+   "t": "2026-12-26T10:00",
+   "v": 830,
    "url": "https://eltiempo.pe/local/rio-piura-supera-los-1-000-m%C2%B3-s-en-el-puente-sanchez-cerro-y-mantiene-en-alerta-a-la-region/"
   },
   {
@@ -625,6 +631,24 @@
   },
   {
    "e": "na",
+   "t": "2026-12-30T02:00",
+   "v": 652.4,
+   "url": "https://eltiempo.pe/local/rio-piura-disminuye-ligeramente-pero-se-mantiene-en-alerta-roja-con-2083-m%C2%B3-s-caudal-aumenta-en-chulucanas-y-tambogrande/"
+  },
+  {
+   "e": "ta",
+   "t": "2026-12-30T02:00",
+   "v": 778,
+   "url": "https://eltiempo.pe/local/rio-piura-disminuye-ligeramente-pero-se-mantiene-en-alerta-roja-con-2083-m%C2%B3-s-caudal-aumenta-en-chulucanas-y-tambogrande/"
+  },
+  {
+   "e": "sc",
+   "t": "2026-12-30T02:00",
+   "v": 2094,
+   "url": "https://eltiempo.pe/local/rio-piura-disminuye-ligeramente-pero-se-mantiene-en-alerta-roja-con-2083-m%C2%B3-s-caudal-aumenta-en-chulucanas-y-tambogrande/"
+  },
+  {
+   "e": "na",
    "t": "2026-12-30T04:00",
    "v": 847,
    "url": "https://x.com/CoerPiuraRegion/status/2138231506153660465"
@@ -676,10 +700,46 @@
    "t": "2026-12-30T07:00",
    "v": 2083,
    "url": "https://x.com/CoerPiuraRegion/status/2138258015430082848"
+  },
+  {
+   "e": "na",
+   "t": "2026-12-30T08:00",
+   "v": 952,
+   "url": "https://www.tiktok.com/@noticias.piura.3/video/7725092725024083207"
+  },
+  {
+   "e": "ta",
+   "t": "2026-12-30T08:00",
+   "v": 1133,
+   "url": "https://www.tiktok.com/@noticias.piura.3/video/7725092725024083207"
+  },
+  {
+   "e": "sc",
+   "t": "2026-12-30T08:00",
+   "v": 2083,
+   "url": "https://www.tiktok.com/@noticias.piura.3/video/7725092725024083207"
+  },
+  {
+   "e": "na",
+   "t": "2026-12-30T09:00",
+   "v": 822,
+   "url": "https://x.com/CoerPiuraRegion/status/2138283224291774668"
+  },
+  {
+   "e": "ta",
+   "t": "2026-12-30T09:00",
+   "v": 1133,
+   "url": "https://x.com/CoerPiuraRegion/status/2138283224291774668"
+  },
+  {
+   "e": "sc",
+   "t": "2026-12-30T09:00",
+   "v": 2056,
+   "url": "https://x.com/CoerPiuraRegion/status/2138283224291774668"
   }
  ],
  "via": {
-  "revisado": "2026-12-30T08:27",
+  "revisado": "2026-12-30T10:22",
   "puntos": [
    {
     "k": "sl",
@@ -704,9 +764,9 @@
    "est": "no",
    "tit": "No hay paso a Máncora",
    "txt": "Entre Talara y Máncora no hay paso: la quebrada Pariñas se llevó parte del puente. Instalar uno modular tomaría unas tres semanas, y el Ministerio de Transportes todavía evalúa una ruta alterna",
-   "cuando": "2026-12-30T00:01",
-   "quien": "El Comercio",
-   "url": "https://elcomercio.pe/lima/sucesos/el-pais-en-riesgo-de-conexion-22-puntos-interrumpidos-en-la-red-vial-nacional-y-tumbes-quedo-aislado-noticia/",
+   "cuando": "2026-12-30T08:55",
+   "quien": "La República",
+   "url": "https://larepublica.pe/sociedad/2026/12/30/colapso-de-puente-parinas-deja-a-tumbes-aislada-suspenden-viajes-y-peligra-abastecimiento-de-alimentos-a-visperas-de-ano-nuevo-464940",
    "nota": "Entre Sullana y Talara, en Santa Lucía, el MTC habilitó un carril con paso restringido, pero el mapa de Sutran de las 9:48 p. m. del 29 todavía marcaba cortes en La Brea. También marcaba paso restringido entre Piura y Sullana, en el km 1008.",
    "nq": "Sutran, en Piura Virtual",
    "nurl": "https://piuravirtual.com/semaforo-piurano-miercoles-30-diciembre-2026/",

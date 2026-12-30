@@ -1,5 +1,5 @@
 {
- "revisado": "2026-12-30T08:27",
+ "revisado": "2026-12-30T10:22",
  "tot": [
   {
    "n": "Al menos 7",
@@ -158,9 +158,9 @@
     "cal",
     "cas"
    ],
-   "g": 2,
+   "g": 3,
    "n": "Urbanización Ignacio Merino y El Chilcal",
-   "t": "El agua llegó a dos metros en algunos sectores y entró a las casas. El 29, el Ministerio de Vivienda sacaba agua de lluvia con bombas en esas dos zonas, en Residencial Piura y en la avenida Grau (Piura Virtual).",
+   "t": "El agua llegó a dos metros en algunos sectores y entró a las casas. El 29, el Ministerio de Vivienda sacaba agua de lluvia con bombas en esas dos zonas, en Residencial Piura y en la avenida Grau (Piura Virtual). El 30, Infobae informó que en Ignacio Merino la humedad tumbó las paredes de una casa.",
    "f": "2026-12-23",
    "q": "Norte Sostenible",
    "url": "https://nortesostenible.com/piura-lluvias-dejan-siete-muertos-y-mas-de-40000-afectados-en-la-region/",
@@ -237,7 +237,7 @@
    ],
    "g": 2,
    "n": "Santa Margarita, La Molina, Los Olivos, Las Dalias y Cinco Esquinas",
-   "t": "Zonas afectadas por la inundación. En Santa Margarita, los vecinos reportan casas inundadas. El 29, los vecinos bloquearon la avenida Chulucanas en protesta por las inundaciones en sus casas (Piura Virtual).",
+   "t": "Zonas afectadas por la inundación. En Santa Margarita, los vecinos reportan casas inundadas. El 29, los vecinos bloquearon la avenida Chulucanas en protesta por las inundaciones en sus casas (Piura Virtual). El 30, Infobae informó que en Cinco Esquinas sigue el agua acumulada, que en algunos puntos supera un metro.",
    "f": "2026-12-23",
    "q": "Norte Sostenible, con vecinos",
    "url": "https://nortesostenible.com/piura-lluvias-dejan-siete-muertos-y-mas-de-40000-afectados-en-la-region/",
@@ -954,7 +954,7 @@
    ],
    "g": 2,
    "n": "Olivares y San Fernando (Tambogrande) y Lágrimas de Curumuy (Piura)",
-   "t": "El río empezó a rebasar por Medio Piura e inunda varios sectores, según un video publicado a las 10:30 a. m. A las 6:19 p. m., Cutivalú también informó del desborde en Lágrimas de Curumuy.",
+   "t": "El río empezó a rebasar por Medio Piura e inunda varios sectores, según un video publicado a las 10:30 a. m. A las 6:19 p. m., Cutivalú también informó del desborde en Lágrimas de Curumuy, e Infobae añadió el 30 que inundó cultivos.",
    "f": "2026-12-29",
    "q": "Juan Nunura, periodista, en TikTok",
    "url": "https://www.tiktok.com/@jnunura/video/7724748816766766357",
@@ -1172,6 +1172,84 @@
    "q": "ENOSA, en Piura Virtual",
    "url": "https://piuravirtual.com/semaforo-piurano-miercoles-30-diciembre-2026/",
    "o": "of"
+  },
+  {
+   "u": [
+    "200104"
+   ],
+   "k": [
+    "cal",
+    "cas"
+   ],
+   "g": 2,
+   "n": "Villa Chulucanas, en Castilla",
+   "t": "El agua entró a las casas y algunas familias piensan dejarlas.",
+   "f": "2026-12-30",
+   "q": "Willax TV, en Infobae",
+   "url": "https://www.infobae.com/peru/2026/12/30/piura-permanece-bajo-el-agua-tras-mas-de-15-horas-de-lluvias-y-crece-la-alerta-por-el-rio/",
+   "o": "pr"
+  },
+  {
+   "u": [
+    "200101"
+   ],
+   "k": [
+    "cal",
+    "mer"
+   ],
+   "g": 2,
+   "n": "Avenida Sánchez Cerro y alrededores del mercado, en el centro de Piura",
+   "t": "Inundados por la lluvia. Cuesta circular por la zona.",
+   "f": "2026-12-30",
+   "q": "Infobae",
+   "url": "https://www.infobae.com/peru/2026/12/30/piura-permanece-bajo-el-agua-tras-mas-de-15-horas-de-lluvias-y-crece-la-alerta-por-el-rio/",
+   "o": "pr"
+  },
+  {
+   "u": [
+    "200104"
+   ],
+   "k": [
+    "ser"
+   ],
+   "g": 2,
+   "n": "Quebrada El Gallo, en Castilla",
+   "t": "La quebrada se activó y personal de salud tuvo que salir en un camión recolector de basura. La nota no dice de qué establecimiento.",
+   "f": "2026-12-30",
+   "q": "Infobae",
+   "url": "https://www.infobae.com/peru/2026/12/30/piura-permanece-bajo-el-agua-tras-mas-de-15-horas-de-lluvias-y-crece-la-alerta-por-el-rio/",
+   "o": "pr"
+  },
+  {
+   "u": [
+    "200104"
+   ],
+   "k": [
+    "cal"
+   ],
+   "g": 3,
+   "n": "Entrada a Los Almendros, en Castilla",
+   "t": "El suelo está hundido y hay losas y escombros en la entrada del asentamiento, según un video publicado a las 8:39 a. m. No pases por ahí.",
+   "f": "2026-12-30",
+   "q": "Vecino, en TikTok",
+   "url": "https://www.tiktok.com/@_/video/7725091260611972373",
+   "o": "re"
+  },
+  {
+   "u": [
+    "200104"
+   ],
+   "k": [
+    "cal",
+    "cas"
+   ],
+   "g": 2,
+   "n": "Urbanización Santa Rosa Country Club, en Castilla",
+   "t": "Calles inundadas, con el agua junto a las casas. El autor de un video publicado a las 8:33 a. m. dice que está totalmente inundada y pide apoyo urgente para las familias.",
+   "f": "2026-12-30",
+   "q": "Usuario, en TikTok",
+   "url": "https://www.tiktok.com/@_/video/7725089642676096263",
+   "o": "re"
   }
  ],
  "fuera": [
