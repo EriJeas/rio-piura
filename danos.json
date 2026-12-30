@@ -1,5 +1,5 @@
 {
- "revisado": "2026-12-29T22:25",
+ "revisado": "2026-12-30T00:24",
  "tot": [
   {
    "n": "Al menos 7",
@@ -144,7 +144,7 @@
    ],
    "g": 3,
    "n": "Agua potable de Piura, Castilla y Veintiséis de Octubre",
-   "t": "Se dañó la tubería principal que viene de la planta de Curumuy. El servicio ya fallaba desde inicios de mes por problemas en la toma de agua.",
+   "t": "Se dañó la tubería principal que viene de la planta de Curumuy. El servicio ya fallaba desde inicios de mes por problemas en la toma de agua. El 29, la Cámara de Comercio de Piura informó que llega menos agua a esa planta por problemas en la toma de Poechos y en el canal Daniel Escobar (Infobae).",
    "f": "2026-12-26",
    "q": "Correo",
    "url": "https://diariocorreo.pe/edicion/piura/lluvias-destruyen-via-al-cerezal-y-danan-tuberia-matriz-de-agua-en-piura-noticia/",
@@ -954,7 +954,7 @@
    ],
    "g": 2,
    "n": "Olivares y San Fernando (Tambogrande) y Lágrimas de Curumuy (Piura)",
-   "t": "El río empezó a rebasar por Medio Piura e inunda varios sectores, según un video publicado a las 10:30 a. m.",
+   "t": "El río empezó a rebasar por Medio Piura e inunda varios sectores, según un video publicado a las 10:30 a. m. A las 6:19 p. m., Cutivalú también informó del desborde en Lágrimas de Curumuy.",
    "f": "2026-12-29",
    "q": "Juan Nunura, periodista, en TikTok",
    "url": "https://www.tiktok.com/@jnunura/video/7724748816766766357",
@@ -1096,6 +1096,21 @@
    "q": "Vecino, en RPP",
    "url": "https://rpp.pe/rotafono/emergencias/piura-pobladores-de-pozo-de-los-ramos-inundados-tras-intensas-lluvias-piden-apoyo-urgente-fenomenos-el-nino-video-noticia-1724915",
    "o": "pr"
+  },
+  {
+   "u": [
+    "200101"
+   ],
+   "k": [
+    "cal"
+   ],
+   "g": 2,
+   "n": "Defensa del río en la ciudad de Piura",
+   "t": "Siguen cayendo losas de la pared de concreto que protege la orilla, según un video publicado a las 7:07 p. m. No dice en qué punto.",
+   "f": "2026-12-29",
+   "q": "Cutivalú, en TikTok",
+   "url": "https://www.tiktok.com/@cutivalu.pe/video/7724882080286461205",
+   "o": "re"
   }
  ],
  "fuera": [

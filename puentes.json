@@ -1,5 +1,5 @@
 {
- "revisado": "2026-12-29T22:25",
+ "revisado": "2026-12-30T00:24",
  "nota": "Cáceres reabrió solo para peatones; Sánchez Cerro sigue cerrado para todos",
  "puentes": [
   {
@@ -66,6 +66,13 @@
     "sig": 1
    },
    {
+    "txt": "Sin confirmación oficial: un video que Cutivalú publicó el 29 a las 7:07 p. m. muestra que siguen cayendo losas de la pared de concreto que protege la orilla del río en la ciudad. No dice en qué punto. Aléjate de la ribera en los dos lados.",
+    "quien": "Cutivalú, en TikTok",
+    "url": "https://www.tiktok.com/@cutivalu.pe/video/7724882080286461205",
+    "hasta": "2026-12-30T18:00",
+    "sig": 1
+   },
+   {
     "txt": "Sin confirmación oficial: un video del 29 muestra que el río ya se salió en el fundo Stewart, en Los Ejidos del Norte, al norte de la ciudad. Si vives por ahí, sal ya a una zona alta.",
     "quien": "Yaku Noticias, en TikTok",
     "url": "https://www.tiktok.com/@yaku.noticias/video/7724790351550041364",
@@ -73,10 +80,17 @@
     "sig": 1
    },
    {
-    "txt": "Otro video del 29, también sin confirmar, muestra que el río rebasa en Medio Piura y entra por Olivares, San Fernando y Lágrimas de Curumuy.",
+    "txt": "En Medio Piura, el río se desbordó en Lágrimas de Curumuy, según informó Cutivalú el 29.",
+    "quien": "Cutivalú, en TikTok",
+    "url": "https://www.tiktok.com/@cutivalu.pe/video/7724869604098559252",
+    "hasta": "2026-12-30T18:00",
+    "sig": 1
+   },
+   {
+    "txt": "Otro video del 29, también sin confirmar, muestra que el río rebasa en Medio Piura y entra por Olivares y San Fernando.",
     "quien": "Juan Nunura, periodista, en TikTok",
     "url": "https://www.tiktok.com/@jnunura/video/7724748816766766357",
-    "hasta": "2026-12-30T12:00",
+    "hasta": "2026-12-30T18:00",
     "sig": 1
    },
    {
@@ -558,10 +572,28 @@
    "t": "2026-12-29T21:00",
    "v": 1969,
    "url": "https://x.com/CoerPiuraRegion/status/2138102639187407293"
+  },
+  {
+   "e": "na",
+   "t": "2026-12-29T22:00",
+   "v": 390,
+   "url": "https://x.com/CoerPiuraRegion/status/2138120267792519392"
+  },
+  {
+   "e": "ta",
+   "t": "2026-12-29T22:00",
+   "v": 889,
+   "url": "https://x.com/CoerPiuraRegion/status/2138120267792519392"
+  },
+  {
+   "e": "sc",
+   "t": "2026-12-29T22:00",
+   "v": 2029,
+   "url": "https://x.com/CoerPiuraRegion/status/2138120267792519392"
   }
  ],
  "via": {
-  "revisado": "2026-12-29T22:25",
+  "revisado": "2026-12-30T00:24",
   "puntos": [
    {
     "k": "sl",
