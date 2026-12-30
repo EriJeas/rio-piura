@@ -1,5 +1,5 @@
 {
- "revisado": "2026-12-29T20:31",
+ "revisado": "2026-12-29T22:25",
  "nota": "Cáceres reabrió solo para peatones; Sánchez Cerro sigue cerrado para todos",
  "puentes": [
   {
@@ -59,6 +59,13 @@
   "hasta": "2026-12-31T06:00",
   "mas": [
    {
+    "txt": "Senamhi también puso en rojo la ciudad: avisa de un probable desborde hasta las 8 a. m. del miércoles 30. Nombra 12 lugares, varios en el Bajo Piura: Chato Chico, Chato Grande, San Pedro, Nuevo San Pedro, Pozo de los Ramos, Nuevo Pozo de los Ramos, Santa Rosa, Algarrobal, Los Mores, San Antonio, Pedregal y Nuevo Pedregal (Pedregal Grande). Si vives en uno de ellos, sal ya. También hay peligro en las zonas bajas de la ciudad.",
+    "quien": "Aviso N.° 2053 de Senamhi, en Piura Virtual",
+    "url": "https://piuravirtual.com/alerta-roja-rio-piura-puente-eguiguren-aviso-2053-senamhi-12-zonas-hasta-miercoles-30-diciembre-2026/",
+    "hasta": "2026-12-30T08:00",
+    "sig": 1
+   },
+   {
     "txt": "Sin confirmación oficial: un video del 29 muestra que el río ya se salió en el fundo Stewart, en Los Ejidos del Norte, al norte de la ciudad. Si vives por ahí, sal ya a una zona alta.",
     "quien": "Yaku Noticias, en TikTok",
     "url": "https://www.tiktok.com/@yaku.noticias/video/7724790351550041364",
@@ -80,7 +87,7 @@
     "sig": 1
    },
    {
-    "txt": "El río Chira también está en rojo: a las 5 p. m. del 29 pasaban 3,030 m³/s por Sullana, por el agua que suelta el reservorio Poechos. El Proyecto Especial Chira Piura pide alejarse de las riberas y poner a salvo bienes y animales.",
+    "txt": "El río Chira también está en rojo: 3,030 m³/s en Sullana a las 5 p. m. del 29. El Proyecto Especial Chira Piura pide alejarse de las riberas y poner a salvo bienes y animales.",
     "quien": "Proyecto Especial Chira Piura, en Piura Virtual",
     "url": "https://piuravirtual.com/rio-chira-3030-m3-s-sullana-poechos-pechp-retirar-animales-riberas-29-diciembre-2026/",
     "hasta": "2026-12-30T10:00",
@@ -515,10 +522,46 @@
    "t": "2026-12-29T18:00",
    "v": 1943,
    "url": "https://x.com/CoerPiuraRegion/status/2138066900861219082"
+  },
+  {
+   "e": "na",
+   "t": "2026-12-29T20:00",
+   "v": 386,
+   "url": "https://x.com/CoerPiuraRegion/status/2138086608209322292"
+  },
+  {
+   "e": "ta",
+   "t": "2026-12-29T20:00",
+   "v": 1007,
+   "url": "https://x.com/CoerPiuraRegion/status/2138086608209322292"
+  },
+  {
+   "e": "sc",
+   "t": "2026-12-29T20:00",
+   "v": 1943,
+   "url": "https://x.com/CoerPiuraRegion/status/2138086608209322292"
+  },
+  {
+   "e": "na",
+   "t": "2026-12-29T21:00",
+   "v": 386,
+   "url": "https://x.com/CoerPiuraRegion/status/2138102639187407293"
+  },
+  {
+   "e": "ta",
+   "t": "2026-12-29T21:00",
+   "v": 947,
+   "url": "https://x.com/CoerPiuraRegion/status/2138102639187407293"
+  },
+  {
+   "e": "sc",
+   "t": "2026-12-29T21:00",
+   "v": 1969,
+   "url": "https://x.com/CoerPiuraRegion/status/2138102639187407293"
   }
  ],
  "via": {
-  "revisado": "2026-12-29T20:31",
+  "revisado": "2026-12-29T22:25",
   "puntos": [
    {
     "k": "sl",
