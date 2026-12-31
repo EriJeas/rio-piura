@@ -1,5 +1,5 @@
 {
- "revisado": "2026-12-31T00:43",
+ "revisado": "2026-12-31T04:31",
  "tot": [
   {
    "n": "Al menos 7",
@@ -1535,7 +1535,7 @@
    ],
    "g": 3,
    "n": "Asentamiento 28 de Julio, en Castilla",
-   "t": "Unas siete calles inundadas por la lluvia, con el agua hasta las rodillas en las entradas principales. Algunas familias dejaron sus casas y otras se quedaron en el segundo piso.",
+   "t": "El 30, según El Comercio, había unas siete calles inundadas por la lluvia, con el agua hasta las rodillas en las entradas principales. Algunas familias dejaron sus casas y otras se quedaron en el segundo piso. Un video de los vecinos (Mi Barrio 28 de Julio, en TikTok), publicado a la 1:03 a. m. del 31, dice que el agua pasó de 1.40 m.",
    "f": "2026-12-30",
    "q": "El Comercio",
    "url": "https://elcomercio.pe/peru/piura/lluvias-en-piura-siete-calles-inundadas-en-el-a-h-28-de-julio-de-castilla-obligan-a-familias-a-abandonar-sus-viviendas-ultimas-noticia",
@@ -1602,6 +1602,40 @@
    "f": "2026-12-30",
    "q": "Walac Noticias, en TikTok",
    "url": "https://www.tiktok.com/@walacnoticias/video/7725317482260548885",
+   "o": "pr"
+  },
+  {
+   "u": [
+    "200402"
+   ],
+   "k": [
+    "via"
+   ],
+   "g": 3,
+   "n": "Quebrada Río Seco, en la ruta a Huancabamba (provincia de Morropón)",
+   "t": "La noche del 30, la corriente arrastró una miniván que venía de Huancabamba. Según la Policía, cinco personas fueron rescatadas y al menos seis estaban desaparecidas a las 11:45 p. m. RPP no precisa el punto; videos de la zona lo ubican en Morropón. No encontramos un reporte oficial sobre si la vía está abierta: no cruces esa quebrada.",
+   "f": "2026-12-30",
+   "q": "Policía Nacional, en RPP",
+   "url": "https://rpp.pe/peru/piura/piura-rio-seco-arrastra-minivan-y-deja-seis-desaparecidos-noticia-1725088",
+   "o": "of",
+   "v": [
+    "hua"
+   ]
+  },
+  {
+   "u": [
+    "200101"
+   ],
+   "k": [
+    "cas",
+    "cal"
+   ],
+   "g": 3,
+   "n": "Asentamiento 4 de Octubre y Los Algarrobos, al noroeste de la ciudad de Piura",
+   "t": "Al menos 100 familias tienen la casa inundada desde hace tres días. La dirigente dice que el agua llega a un metro dentro de las casas y pide cisternas. Publicado a las 12:54 a. m.",
+   "f": "2026-12-31",
+   "q": "Dirigente vecinal, en RPP",
+   "url": "https://rpp.pe/peru/piura/piura-al-menos-100-familias-del-asentamiento-humano-4-de-octubre-piden-cisternas-tras-inundacion-por-lluvias-noticia-1725093",
    "o": "pr"
   }
  ],
