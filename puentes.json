@@ -1,6 +1,6 @@
 {
- "revisado": "2026-12-30T20:29",
- "nota": "Cáceres y Sánchez Cerro: hasta las 6:12 p. m. del 30 no se conocía ningún anuncio de reapertura. Perú21 informó esa mañana que Eguiguren y Bolognesi seguían habilitados",
+ "revisado": "2026-12-31T00:39",
+ "nota": "América Noticias informó el 30 a las 11:28 p. m. que dos puentes seguían cerrados, sin nombrarlos. Cáceres y Sánchez Cerro: hasta las 6:12 p. m. no se conocía ningún anuncio de reapertura (Piura Virtual)",
  "puentes": [
   {
    "n": "Cáceres",
@@ -58,6 +58,13 @@
   "hasta": "2026-12-31T11:00",
   "mas": [
    {
+    "txt": "Lluvia muy fuerte en la ciudad: entre las 10 p. m. y la medianoche cayeron 86 mm en Miraflores y 77 en la estación Piura, las dos en Castilla, según Senamhi. Un video de Noticias sin Filtro, publicado a las 11:35 p. m. del 30, muestra calles de Castilla inundadas y dice que el agua está entrando a las casas. Si estás en un piso alto y seguro, quédate ahí. Si entra agua a tu casa, corta la luz antes de que suba, sube a lo más alto y llama al 116. Si tu casa tiene grietas o el suelo se hunde, no te quedes: pide ayuda al 116. No camines por calles inundadas: el agua puede tapar buzones abiertos.",
+    "quien": "Senamhi, red de estaciones",
+    "url": "https://observatorio.senamhi.gob.pe/investigadores/red-estaciones",
+    "hasta": "2026-12-31T06:00",
+    "sig": 1
+   },
+   {
     "txt": "Senamhi emitió otro aviso rojo, de lluvia extrema, hasta las 11 a. m. del jueves 31. En la costa norte, donde está Piura, calcula de 25 a 180 mm en 24 horas. Es para toda la costa norte: no se sabe en qué lugar caerá más. También puede haber rayos y vientos fuertes. Pon en alto ahora documentos, medicinas y artefactos. No cruces calles inundadas ni quebradas.",
     "quien": "Aviso N.° 364 de Senamhi",
     "url": "https://observatorio.senamhi.gob.pe/avisos/aviso-lluvias-intensas-24h",
@@ -65,17 +72,17 @@
     "sig": 1
    },
    {
-    "txt": "Senamhi advirtió el 30 que el río Piura podría volver al nivel rojo por la lluvia que espera para el 30 y el 31 en las partes alta y media de la cuenca. No dio hora ni caudal. Calcula hasta 185 mm en Piura el 30 y hasta 140 el 31; en Chulucanas, río arriba, hasta 195 cada día. Es lo máximo que espera, no lluvia segura. Son cifras de otra publicación, algo distintas de las del aviso N.° 364.",
+    "txt": "Senamhi advirtió el 30 que el río Piura podría volver al nivel rojo por la lluvia en las partes alta y media de la cuenca. No dio hora ni caudal. Para el jueves 31 calcula hasta 140 mm en Piura y hasta 195 en Chulucanas, río arriba. Es lo máximo que espera, no lluvia segura. Son cifras de otra publicación, algo distintas de las del aviso N.° 364.",
     "quien": "Senamhi, en RPP y Piura Virtual",
     "url": "https://rpp.pe/peru/piura/senamhi-advierte-que-caudal-del-rio-piura-superaria-umbral-rojo-durante-los-ultimos-dias-del-ano-por-intensas-lluvias-noticia-1725064",
     "hasta": "2026-12-31T23:59",
     "sig": 1
    },
    {
-    "txt": "El peligro sigue. A las 8 p. m. del 30, el río bajaba en la ciudad: 1,509 m³/s según Senamhi, y 1,799 a las 7 p. m. según el PECHP. El rojo empieza en 1,900. Puede volver a subir: todavía puede llegar agua de Tambogrande y llover fuerte esta noche. El aviso naranja de Senamhi para la ciudad rige hasta la medianoche del miércoles 30.",
+    "txt": "El río volvió a subir un poco en la ciudad: a la medianoche llevaba 1,586 m³/s, según Senamhi; a las 8 p. m. del 30 había bajado a 1,509. A las 10 p. m., el PECHP midió 1,701, y allí todavía bajaba. El rojo empieza en 1,900. Con esta lluvia puede subir más. Senamhi alargó su aviso naranja para la ciudad hasta las 8 a. m. del jueves 31.",
     "quien": "Aviso N.° 2064 de Senamhi",
     "url": "https://observatorio.senamhi.gob.pe/avisos/avisos-hidrologicos/71375?stationCode=210503",
-    "hasta": "2026-12-31T00:00",
+    "hasta": "2026-12-31T08:00",
     "sig": 1
    },
    {
@@ -86,14 +93,14 @@
     "sig": 1
    },
    {
-    "txt": "Tambogrande sigue con aviso rojo de Senamhi hasta las 5 a. m. del jueves 31. A las 7 p. m. del 30, el río bajaba allí, pero seguía muy alto: 1,815 m³/s. Al mediodía había llegado a 2,009; faltan los datos de 1 a 4 p. m. También a las 7 p. m., el PECHP midió 1,199. El rojo empieza en 1,200. Aléjate de la ribera.",
+    "txt": "Tambogrande sigue en rojo, según Senamhi, que alargó su aviso hasta las 9 a. m. del jueves 31. A las 11 p. m. del 30, el río llevaba allí 1,602 m³/s y ya no bajaba: en la última hora habían caído 33 mm de lluvia. El PECHP midió menos: 1,166 a las 10 p. m. El rojo empieza en 1,200. Aléjate de la ribera.",
     "quien": "Aviso N.° 2031 de Senamhi",
     "url": "https://observatorio.senamhi.gob.pe/avisos/avisos-hidrologicos/71316?stationCode=47E0522C",
-    "hasta": "2026-12-31T05:00",
+    "hasta": "2026-12-31T09:00",
     "sig": 1
    },
    {
-    "txt": "En el Bajo Piura, las crecidas ya causaron desbordes que afectaron cultivos y poblados, confirmó el 30 un especialista de Senamhi. No precisó dónde. Lo más alto que pasó por la ciudad, a las 4 a. m., va hacia allá y no hay hora oficial de llegada: no esperes una hora para salir.",
+    "txt": "En el Bajo Piura, las crecidas ya causaron desbordes que afectaron cultivos y poblados, confirmó el 30 un especialista de Senamhi. No precisó dónde. Lo más alto que pasó por la ciudad, a las 4 a. m. del miércoles 30, va hacia allá y no hay hora oficial de llegada: no esperes una hora para salir.",
     "quien": "Senamhi, en Piura Virtual",
     "url": "https://piuravirtual.com/rio-piura-crecida-hacia-bajo-piura-cura-mori-sin-hora-oficial-miercoles-30-diciembre-2026/",
     "hasta": "2026-12-31T08:00",
@@ -128,10 +135,17 @@
     "sig": 1
    },
    {
-    "txt": "El río Chira sigue en rojo. A las 8 p. m. del 30 bajaba: 1,724 m³/s en el puente Simón Rodríguez, en Amotape. Allí el rojo empieza en 1,300. Aléjate de las riberas.",
+    "txt": "El río Chira sigue en rojo. A la medianoche bajaba: 1,540 m³/s en el puente Simón Rodríguez, en Amotape. Allí el rojo empieza en 1,300. Aléjate de las riberas.",
     "quien": "Senamhi, estación Simón Rodríguez. Aviso N.° 2025, hasta las 8 p. m. del jueves 31",
     "url": "https://observatorio.senamhi.gob.pe/avisos/avisos-hidrologicos/71298?stationCode=47E0B1DE",
     "hasta": "2026-12-31T20:00",
+    "sig": 1
+   },
+   {
+    "txt": "El río Alamor, en Lancones (Sullana), subía muy rápido: a las 11 p. m. del 30 llevaba 414 m³/s, en naranja, y una hora antes, 252. Allí el rojo empieza en 423: puede haberlo alcanzado ya. Aléjate de la ribera ahora.",
+    "quien": "Aviso N.° 2076 de Senamhi, hasta las 11 a. m. del jueves 31",
+    "url": "https://observatorio.senamhi.gob.pe/avisos/avisos-hidrologicos/71393?stationCode=47E0D438",
+    "hasta": "2026-12-31T11:00",
     "sig": 1
    }
   ],
@@ -785,10 +799,46 @@
    "t": "2026-12-30T19:00",
    "v": 1799,
    "url": "https://x.com/CoerPiuraRegion/status/2138436614279791020"
+  },
+  {
+   "e": "na",
+   "t": "2026-12-30T20:00",
+   "v": 474,
+   "url": "https://x.com/CoerPiuraRegion/status/2138468200559870436"
+  },
+  {
+   "e": "ta",
+   "t": "2026-12-30T20:00",
+   "v": 1199,
+   "url": "https://x.com/CoerPiuraRegion/status/2138468200559870436"
+  },
+  {
+   "e": "sc",
+   "t": "2026-12-30T20:00",
+   "v": 1779,
+   "url": "https://x.com/CoerPiuraRegion/status/2138468200559870436"
+  },
+  {
+   "e": "na",
+   "t": "2026-12-30T22:00",
+   "v": 468,
+   "url": "https://x.com/CoerPiuraRegion/status/2138480592140263589"
+  },
+  {
+   "e": "ta",
+   "t": "2026-12-30T22:00",
+   "v": 1166,
+   "url": "https://x.com/CoerPiuraRegion/status/2138480592140263589"
+  },
+  {
+   "e": "sc",
+   "t": "2026-12-30T22:00",
+   "v": 1701,
+   "url": "https://x.com/CoerPiuraRegion/status/2138480592140263589"
   }
  ],
  "via": {
-  "revisado": "2026-12-30T20:29",
+  "revisado": "2026-12-31T00:39",
   "puntos": [
    {
     "k": "sl",

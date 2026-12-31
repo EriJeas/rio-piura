@@ -1,5 +1,5 @@
 {
- "revisado": "2026-12-30T20:29",
+ "revisado": "2026-12-31T00:39",
  "tot": [
   {
    "n": "Al menos 7",
@@ -1213,7 +1213,7 @@
    ],
    "g": 3,
    "n": "Entrada a Los Almendros, en Castilla",
-   "t": "El suelo está hundido y hay losas y escombros en la entrada del asentamiento, según un video publicado a las 8:39 a. m. No pases por ahí.",
+   "t": "El suelo está hundido y hay losas y escombros en la entrada del asentamiento, según un video publicado a las 8:39 a. m. No pases por ahí. A las 11:12 p. m., Walac Noticias publicó que los vecinos temen por sus casas.",
    "f": "2026-12-30",
    "q": "Vecino, en TikTok",
    "url": "https://www.tiktok.com/@_/video/7725091260611972373",
@@ -1539,6 +1539,69 @@
    "f": "2026-12-30",
    "q": "El Comercio",
    "url": "https://elcomercio.pe/peru/piura/lluvias-en-piura-siete-calles-inundadas-en-el-a-h-28-de-julio-de-castilla-obligan-a-familias-a-abandonar-sus-viviendas-ultimas-noticia",
+   "o": "pr"
+  },
+  {
+   "u": [
+    "200104"
+   ],
+   "k": [
+    "cal"
+   ],
+   "g": 2,
+   "n": "Avenida Cáceres, en el cruce con la avenida Irazola",
+   "t": "Se volvió a inundar con la lluvia del martes 29, que duró cerca de 15 horas. Las motos cruzaban por el agua, con riesgo de que se malogre el motor.",
+   "f": "2026-12-30",
+   "q": "SOL TV",
+   "url": "https://soltvperu.com/piura-lluvia-125-mm-vuelve-a-inundar-avenida-caceres/",
+   "o": "pr"
+  },
+  {
+   "u": [
+    "200104"
+   ],
+   "k": [
+    "cal",
+    "cas"
+   ],
+   "g": 3,
+   "n": "Calles de Castilla, con la lluvia de la noche del 30",
+   "t": "La lluvia fuerte volvió a inundar calles y el agua está entrando a las casas, según un video publicado a las 11:35 p. m. No dice en qué calles.",
+   "f": "2026-12-30",
+   "q": "Noticias sin Filtro, en TikTok",
+   "url": "https://www.tiktok.com/@noticiassin_filtro/video/7725322154367012116",
+   "o": "re"
+  },
+  {
+   "u": [
+    "200104"
+   ],
+   "k": [
+    "cas"
+   ],
+   "g": 3,
+   "n": "Casas en riesgo en Castilla",
+   "t": "Cerca de 10 casas están a punto de colapsar por la lluvia y otros sectores siguen inundados, según un reporte publicado a las 11:28 p. m. No dice en qué zona están.",
+   "f": "2026-12-30",
+   "q": "América Noticias, en TikTok",
+   "url": "https://www.tiktok.com/@americanoticias/video/7725320456366132498",
+   "o": "pr"
+  },
+  {
+   "u": [
+    "200205",
+    "200201"
+   ],
+   "k": [
+    "via",
+    "cas"
+   ],
+   "g": 4,
+   "n": "Carretera Montero–Ayabaca, en Naranjo de Conta",
+   "t": "Sin paso: un deslizamiento bloqueó la carretera y cortó el tránsito hacia Jililí, Sícchez y varios caseríos. En el caserío Lanche, otro deslizamiento dañó tres casas. Publicado a las 11:17 p. m.",
+   "f": "2026-12-30",
+   "q": "Walac Noticias, en TikTok",
+   "url": "https://www.tiktok.com/@walacnoticias/video/7725317482260548885",
    "o": "pr"
   }
  ],
