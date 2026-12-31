@@ -1,5 +1,5 @@
 {
- "revisado": "2026-12-31T00:39",
+ "revisado": "2026-12-31T00:43",
  "nota": "América Noticias informó el 30 a las 11:28 p. m. que dos puentes seguían cerrados, sin nombrarlos. Cáceres y Sánchez Cerro: hasta las 6:12 p. m. no se conocía ningún anuncio de reapertura (Piura Virtual)",
  "puentes": [
   {
@@ -58,7 +58,7 @@
   "hasta": "2026-12-31T11:00",
   "mas": [
    {
-    "txt": "Lluvia muy fuerte en la ciudad: entre las 10 p. m. y la medianoche cayeron 86 mm en Miraflores y 77 en la estación Piura, las dos en Castilla, según Senamhi. Un video de Noticias sin Filtro, publicado a las 11:35 p. m. del 30, muestra calles de Castilla inundadas y dice que el agua está entrando a las casas. Si estás en un piso alto y seguro, quédate ahí. Si entra agua a tu casa, corta la luz antes de que suba, sube a lo más alto y llama al 116. Si tu casa tiene grietas o el suelo se hunde, no te quedes: pide ayuda al 116. No camines por calles inundadas: el agua puede tapar buzones abiertos.",
+    "txt": "Lluvia muy fuerte en la ciudad: entre las 10 p. m. y la medianoche cayeron 86 mm en Miraflores y 77 en la estación Piura, las dos en Castilla, según Senamhi. Un video de Noticias sin Filtro, publicado a las 11:35 p. m. del 30, muestra calles de Castilla inundadas y dice que el agua está entrando a las casas. Si estás en un piso alto y seguro, quédate ahí. Si entra agua a tu casa, corta la luz antes de que suba, sube a lo más alto y llama al 116. Si tu casa tiene grietas o el suelo se hunde, no te quedes: llama al 116 y sal si puedes hacerlo sin cruzar agua. No camines por calles inundadas: el agua puede tapar buzones abiertos.",
     "quien": "Senamhi, red de estaciones",
     "url": "https://observatorio.senamhi.gob.pe/investigadores/red-estaciones",
     "hasta": "2026-12-31T06:00",
@@ -86,7 +86,7 @@
     "sig": 1
    },
    {
-    "txt": "Senamhi nombró 12 lugares en riesgo junto al río, varios en el Bajo Piura: Chato Chico, Chato Grande, San Pedro, Nuevo San Pedro, Pozo de los Ramos, Nuevo Pozo de los Ramos, Santa Rosa, Algarrobal, Los Mores, San Antonio, Pedregal y Nuevo Pedregal (Pedregal Grande). El COER declaró alerta roja el 29, y hasta las 6:12 p. m. del 30 no se conocía que la hubiera levantado: si estás en uno de ellos, sal ya. Si ya saliste, no regreses todavía, tampoco a las zonas bajas de la ciudad.",
+    "txt": "Senamhi nombró 12 lugares en riesgo junto al río, varios en el Bajo Piura: Chato Chico, Chato Grande, San Pedro, Nuevo San Pedro, Pozo de los Ramos, Nuevo Pozo de los Ramos, Santa Rosa, Algarrobal, Los Mores, San Antonio, Pedregal y Nuevo Pedregal (Pedregal Grande). El COER declaró alerta roja el 29, y hasta las 6:12 p. m. del 30 no se conocía que la hubiera levantado: si estás en uno de ellos y tu camino está seco, sal ya. Si ya hay agua en el camino, no la cruces: sube a lo más alto y llama al 116. Si ya saliste, no regreses todavía, tampoco a las zonas bajas de la ciudad.",
     "quien": "Aviso N.° 2064 de Senamhi, del 30 de diciembre",
     "url": "https://observatorio.senamhi.gob.pe/avisos/avisos-hidrologicos/71375?stationCode=210503",
     "hasta": "2026-12-31T11:00",
@@ -107,7 +107,7 @@
     "sig": 1
    },
    {
-    "txt": "El río ya se salió en diez sectores del Medio Piura, río arriba de la ciudad, entre ellos Ejidos del Norte, La Palma, El Cerezal, Curumuy y Olivares–San Fernando, según los agricultores. Si vives por ahí, sal a una zona alta.",
+    "txt": "El río ya se salió en diez sectores del Medio Piura, río arriba de la ciudad, entre ellos Ejidos del Norte, La Palma, El Cerezal, Curumuy y Olivares–San Fernando, según los agricultores. Si vives por ahí, sal a una zona alta, sin cruzar agua.",
     "quien": "La República, 30 de diciembre",
     "url": "https://larepublica.pe/sociedad/2026/12/30/rio-piura-se-desborda-y-afecta-600-hectareas-de-cultivos-agricultores-reportan-perdidas-de-mas-de-s10-millones-2177130",
     "hasta": "2026-12-31T08:00",
@@ -838,7 +838,7 @@
   }
  ],
  "via": {
-  "revisado": "2026-12-31T00:39",
+  "revisado": "2026-12-31T00:43",
   "puntos": [
    {
     "k": "sl",
