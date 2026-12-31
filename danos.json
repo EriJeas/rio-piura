@@ -1,5 +1,5 @@
 {
- "revisado": "2026-12-31T08:33",
+ "revisado": "2026-12-31T12:28",
  "tot": [
   {
    "n": "Al menos 7",
@@ -1617,10 +1617,10 @@
    ],
    "g": 3,
    "n": "Quebrada Río Seco, en la ruta a Huancabamba (provincia de Morropón)",
-   "t": "La noche del 30, en el distrito de Buenos Aires, la corriente arrastró una miniván que venía de Huancabamba. La Policía contó cinco rescatados y al menos seis desaparecidos (RPP). Según familiares y testigos, los rescatados son ocho. La búsqueda seguía a las 7:56 a. m. No cruces esa quebrada.",
+   "t": "La noche del 30, en el distrito de Buenos Aires, la corriente arrastró una miniván que venía de Huancabamba. La Policía contó cinco rescatados y al menos seis desaparecidos (RPP). Luego, según familiares y testigos, los sobrevivientes eran ocho, e Infobae decía a las 10:42 a. m. que cinco personas seguían sin aparecer. No hay un balance oficial al día. No cruces esa quebrada.",
    "f": "2026-12-31",
-   "q": "La República",
-   "url": "https://larepublica.pe/sociedad/2026/12/31/piura-minivan-es-arrastrada-por-huaico-en-quebrada-rio-seco-y-deja-al-menos-6-desaparecidos-2150563",
+   "q": "Infobae y RPP",
+   "url": "https://www.infobae.com/peru/2026/12/31/encontraron-con-vida-a-una-de-las-desaparecidas-en-el-arrastre-de-la-minivan-en-piura-pero-cinco-personas-siguen-sin-aparecer/",
    "o": "pr",
    "v": [
     "hua"
@@ -1686,6 +1686,115 @@
    "q": "Sutran y Ministerio de Transportes, en Piura Virtual",
    "url": "https://piuravirtual.com/playa-ano-nuevo-piura-mancora-colan-sechura-camino-oleaje-lluvia-31-diciembre-2026-1-enero-2027/",
    "o": "of"
+  },
+  {
+   "u": [
+    "200501"
+   ],
+   "k": [
+    "cas",
+    "ser"
+   ],
+   "g": 3,
+   "n": "Balneario de Cangrejos, en Paita",
+   "t": "Una quebrada destruyó dos casas y tiene en riesgo a otra. También se llevó postes: la zona quedó sin luz. Publicado a las 11:46 a. m. No te acerques a los cables.",
+   "f": "2026-12-31",
+   "q": "SOL TV Noticias, en TikTok",
+   "url": "https://www.tiktok.com/@soltvperu/video/7725510518261157141",
+   "o": "pr"
+  },
+  {
+   "u": [
+    "200107"
+   ],
+   "k": [
+    "cas"
+   ],
+   "g": 3,
+   "n": "Asentamiento 26 de Noviembre, en Cura Mori",
+   "t": "El dren 1308 se desbordó y, con la lluvia, el agua entró a todas las casas. Las familias ya salieron, según la radio del distrito. Publicado a las 10:12 a. m.",
+   "f": "2026-12-31",
+   "q": "Radio Estrella Cura Mori, en TikTok",
+   "url": "https://www.tiktok.com/@radioestrella_curamori/video/7725486352657124626",
+   "o": "pr"
+  },
+  {
+   "u": [
+    "200107"
+   ],
+   "k": [
+    "cal",
+    "cas"
+   ],
+   "g": 2,
+   "n": "Asentamiento Eleuterio Cisneros, en Cura Mori",
+   "t": "Inundado, según una vecina, en un video publicado a las 3:32 a. m.",
+   "f": "2026-12-31",
+   "q": "Vecina, en TikTok",
+   "url": "https://www.tiktok.com/@_/video/7725383225782275335",
+   "o": "re"
+  },
+  {
+   "u": [
+    "200104"
+   ],
+   "k": [
+    "cal"
+   ],
+   "g": 2,
+   "n": "Avenida Luis Montero y alrededores del colegio Santa Mónica, en Castilla",
+   "t": "El agua cubre la avenida y el parque frente al colegio, después de unos 107 mm de lluvia en la madrugada. Dato de la mañana del 31.",
+   "f": "2026-12-31",
+   "q": "Piura Virtual",
+   "url": "https://piuravirtual.com/castilla-avenida-luis-montero-colegio-santa-monica-inundados-lluvia-31-diciembre-2026/",
+   "o": "pr"
+  },
+  {
+   "u": [
+    "200104"
+   ],
+   "k": [
+    "pue"
+   ],
+   "g": 3,
+   "n": "Puente peatonal entre Cossío del Pomar y Los Almendros, en Castilla",
+   "t": "La lluvia se llevó la tierra que sostiene su base y podría caer, según un video publicado a las 7:40 a. m. No lo uses.",
+   "f": "2026-12-31",
+   "q": "La Cabra, en TikTok",
+   "url": "https://www.tiktok.com/@la_cabra.pe/video/7725447220295847188",
+   "o": "re"
+  },
+  {
+   "u": [
+    "200104"
+   ],
+   "k": [
+    "cal",
+    "cas"
+   ],
+   "g": 3,
+   "n": "Avenida Grau, cuadra 11, en Castilla",
+   "t": "Familias dejaron sus casas la noche del 30, después de la lluvia fuerte. Publicado a las 3:03 a. m. del 31.",
+   "f": "2026-12-31",
+   "q": "El Demócrata, en TikTok",
+   "url": "https://www.tiktok.com/@eldemocrataoficial/video/7725375828208536852",
+   "o": "re"
+  },
+  {
+   "u": [
+    "200104"
+   ],
+   "k": [
+    "cal",
+    "cas"
+   ],
+   "g": 2,
+   "n": "Asentamiento Independencia, en Castilla",
+   "t": "Inundado tras tres lluvias seguidas entre la noche y la madrugada. Un vecino pedía una balsa inflable, según un video publicado a las 4:06 a. m.",
+   "f": "2026-12-31",
+   "q": "Vecino, en TikTok",
+   "url": "https://www.tiktok.com/@_/video/7725392004628090164",
+   "o": "re"
   }
  ],
  "fuera": [
