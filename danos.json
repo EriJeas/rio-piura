@@ -1,5 +1,5 @@
 {
- "revisado": "2026-12-30T16:26",
+ "revisado": "2026-12-30T20:29",
  "tot": [
   {
    "n": "Al menos 7",
@@ -641,10 +641,10 @@
    ],
    "g": 3,
    "n": "Agua potable de Talara, Negritos y El Alto",
-   "t": "Sin servicio desde el 11 o 12 por daños en la tubería. Tres de los cinco tramos dañados seguían en reparación.",
-   "f": "2026-12-21",
-   "q": "EPS Grau, en Norte Sostenible",
-   "url": "https://nortesostenible.com/talara-lleva-15-dias-sin-agua-potable-vecinos-bloquean-vias-y-recurren-al-mar-ante-desabastecimiento/",
+   "t": "Sin servicio desde el 11 o 12 por daños en la tubería (EPS Grau, 21 de diciembre). El 30, la empresa encontró dos tramos desconectados y no dio fecha para que vuelva el agua. El buque B. A. P. Pisco llevó 100 mil litros a Talara, que repartirán cinco cisternas.",
+   "f": "2026-12-30",
+   "q": "EPS Grau, en Piura Virtual",
+   "url": "https://piuravirtual.com/talara-buque-bap-pisco-100-mil-litros-agua-potable-cisternas-eps-grau-tuberia-30-diciembre-2026/",
    "o": "of"
   },
   {
@@ -1523,6 +1523,22 @@
    "f": "2026-12-30",
    "q": "Correo",
    "url": "https://diariocorreo.pe/edicion/piura/lluvias-destruyen-carreteras-y-colapsan-puentes-en-piura-noticia/",
+   "o": "pr"
+  },
+  {
+   "u": [
+    "200104"
+   ],
+   "k": [
+    "cal",
+    "cas"
+   ],
+   "g": 3,
+   "n": "Asentamiento 28 de Julio, en Castilla",
+   "t": "Unas siete calles inundadas por la lluvia, con el agua hasta las rodillas en las entradas principales. Algunas familias dejaron sus casas y otras se quedaron en el segundo piso.",
+   "f": "2026-12-30",
+   "q": "El Comercio",
+   "url": "https://elcomercio.pe/peru/piura/lluvias-en-piura-siete-calles-inundadas-en-el-a-h-28-de-julio-de-castilla-obligan-a-familias-a-abandonar-sus-viviendas-ultimas-noticia",
    "o": "pr"
   }
  ],

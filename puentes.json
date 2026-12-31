@@ -1,14 +1,14 @@
 {
- "revisado": "2026-12-30T16:26",
- "nota": "Cáceres y Sánchez Cerro: hasta la 1:27 p. m. no se conocía ningún anuncio de reapertura. Perú21 informó en la mañana que Eguiguren y Bolognesi seguían habilitados",
+ "revisado": "2026-12-30T20:29",
+ "nota": "Cáceres y Sánchez Cerro: hasta las 6:12 p. m. del 30 no se conocía ningún anuncio de reapertura. Perú21 informó esa mañana que Eguiguren y Bolognesi seguían habilitados",
  "puentes": [
   {
    "n": "Cáceres",
    "est": "cerrado",
-   "txt": "Cerrado para vehículos y peatones, según Infobae y Exitosa el 30. Hasta la 1:27 p. m., Piura Virtual no encontró anuncio de reapertura. Ante la duda, no cruces",
-   "cuando": "2026-12-30T13:27",
+   "txt": "Cerrado para vehículos y peatones, según Infobae y Exitosa el 30. Hasta las 6:12 p. m., Piura Virtual no encontró anuncio de reapertura. Ante la duda, no cruces",
+   "cuando": "2026-12-30T18:12",
    "quien": "Piura Virtual",
-   "url": "https://piuravirtual.com/rio-piura-baja-a-naranja-ciudad-tambogrande-sigue-en-rojo-aviso-senamhi-hasta-medianoche-30-diciembre-2026/",
+   "url": "https://piuravirtual.com/rio-piura-podria-volver-nivel-rojo-senamhi-lluvias-mas-100-milimetros-30-31-diciembre-2026-bajo-piura/",
    "rojo": true
   },
   {
@@ -23,10 +23,10 @@
   {
    "n": "Sánchez Cerro",
    "est": "cerrado",
-   "txt": "Cerrado para vehículos y peatones, según Radio Cutivalú el 29. Hasta la 1:27 p. m. del 30, Piura Virtual no encontró anuncio de reapertura",
-   "cuando": "2026-12-30T13:27",
+   "txt": "Cerrado para vehículos y peatones, según Radio Cutivalú el 29. Hasta las 6:12 p. m. del 30, Piura Virtual no encontró anuncio de reapertura",
+   "cuando": "2026-12-30T18:12",
    "quien": "Piura Virtual",
-   "url": "https://piuravirtual.com/rio-piura-baja-a-naranja-ciudad-tambogrande-sigue-en-rojo-aviso-senamhi-hasta-medianoche-30-diciembre-2026/",
+   "url": "https://piuravirtual.com/rio-piura-podria-volver-nivel-rojo-senamhi-lluvias-mas-100-milimetros-30-31-diciembre-2026-bajo-piura/",
    "rojo": true
   },
   {
@@ -65,14 +65,28 @@
     "sig": 1
    },
    {
-    "txt": "El peligro sigue, aunque Senamhi pasó su aviso para la ciudad de rojo a naranja el miércoles 30 al mediodía, con 1,815 m³/s. El rojo empieza en 1,900. A las 2 p. m., el PECHP también midió menos: 1,887. Aun así, el COER lo sigue marcando en rojo. Además, viene más agua de Tambogrande y puede llover fuerte esta noche. El aviso rige hasta la medianoche y nombra los mismos 12 lugares, varios en el Bajo Piura: Chato Chico, Chato Grande, San Pedro, Nuevo San Pedro, Pozo de los Ramos, Nuevo Pozo de los Ramos, Santa Rosa, Algarrobal, Los Mores, San Antonio, Pedregal y Nuevo Pedregal (Pedregal Grande). La alerta roja del COER sigue: si estás en uno de ellos, sal ya. Si ya saliste, no regreses todavía, tampoco a las zonas bajas de la ciudad.",
+    "txt": "Senamhi advirtió el 30 que el río Piura podría volver al nivel rojo por la lluvia que espera para el 30 y el 31 en las partes alta y media de la cuenca. No dio hora ni caudal. Calcula hasta 185 mm en Piura el 30 y hasta 140 el 31; en Chulucanas, río arriba, hasta 195 cada día. Es lo máximo que espera, no lluvia segura. Son cifras de otra publicación, algo distintas de las del aviso N.° 364.",
+    "quien": "Senamhi, en RPP y Piura Virtual",
+    "url": "https://rpp.pe/peru/piura/senamhi-advierte-que-caudal-del-rio-piura-superaria-umbral-rojo-durante-los-ultimos-dias-del-ano-por-intensas-lluvias-noticia-1725064",
+    "hasta": "2026-12-31T23:59",
+    "sig": 1
+   },
+   {
+    "txt": "El peligro sigue. A las 8 p. m. del 30, el río bajaba en la ciudad: 1,509 m³/s según Senamhi, y 1,799 a las 7 p. m. según el PECHP. El rojo empieza en 1,900. Puede volver a subir: todavía puede llegar agua de Tambogrande y llover fuerte esta noche. El aviso naranja de Senamhi para la ciudad rige hasta la medianoche del miércoles 30.",
     "quien": "Aviso N.° 2064 de Senamhi",
     "url": "https://observatorio.senamhi.gob.pe/avisos/avisos-hidrologicos/71375?stationCode=210503",
     "hasta": "2026-12-31T00:00",
     "sig": 1
    },
    {
-    "txt": "Tambogrande sigue con aviso rojo de Senamhi hasta las 5 a. m. del jueves 31. A las 12 p. m. del 30, el río llevaba allí 2,009 m³/s y subía; Senamhi no ha publicado un dato más nuevo. A las 2 p. m., el PECHP midió 1,216, también subiendo. El rojo empieza en 1,200. Aléjate de la ribera.",
+    "txt": "Senamhi nombró 12 lugares en riesgo junto al río, varios en el Bajo Piura: Chato Chico, Chato Grande, San Pedro, Nuevo San Pedro, Pozo de los Ramos, Nuevo Pozo de los Ramos, Santa Rosa, Algarrobal, Los Mores, San Antonio, Pedregal y Nuevo Pedregal (Pedregal Grande). El COER declaró alerta roja el 29, y hasta las 6:12 p. m. del 30 no se conocía que la hubiera levantado: si estás en uno de ellos, sal ya. Si ya saliste, no regreses todavía, tampoco a las zonas bajas de la ciudad.",
+    "quien": "Aviso N.° 2064 de Senamhi, del 30 de diciembre",
+    "url": "https://observatorio.senamhi.gob.pe/avisos/avisos-hidrologicos/71375?stationCode=210503",
+    "hasta": "2026-12-31T11:00",
+    "sig": 1
+   },
+   {
+    "txt": "Tambogrande sigue con aviso rojo de Senamhi hasta las 5 a. m. del jueves 31. A las 7 p. m. del 30, el río bajaba allí, pero seguía muy alto: 1,815 m³/s. Al mediodía había llegado a 2,009; faltan los datos de 1 a 4 p. m. También a las 7 p. m., el PECHP midió 1,199. El rojo empieza en 1,200. Aléjate de la ribera.",
     "quien": "Aviso N.° 2031 de Senamhi",
     "url": "https://observatorio.senamhi.gob.pe/avisos/avisos-hidrologicos/71316?stationCode=47E0522C",
     "hasta": "2026-12-31T05:00",
@@ -114,7 +128,7 @@
     "sig": 1
    },
    {
-    "txt": "El río Chira sigue en rojo, aunque baja: 1,924 m³/s a las 4 p. m. del 30 en el puente Simón Rodríguez, en Amotape. Allí el rojo empieza en 1,300. Aléjate de las riberas.",
+    "txt": "El río Chira sigue en rojo. A las 8 p. m. del 30 bajaba: 1,724 m³/s en el puente Simón Rodríguez, en Amotape. Allí el rojo empieza en 1,300. Aléjate de las riberas.",
     "quien": "Senamhi, estación Simón Rodríguez. Aviso N.° 2025, hasta las 8 p. m. del jueves 31",
     "url": "https://observatorio.senamhi.gob.pe/avisos/avisos-hidrologicos/71298?stationCode=47E0B1DE",
     "hasta": "2026-12-31T20:00",
@@ -124,42 +138,6 @@
   "rj": 1
  },
  "lecturas": [
-  {
-   "e": "ta",
-   "t": "2026-12-26T06:00",
-   "v": 806,
-   "url": "https://eltiempo.pe/local/rio-piura-supera-los-1-000-m%C2%B3-s-en-el-puente-sanchez-cerro-y-mantiene-en-alerta-a-la-region/"
-  },
-  {
-   "e": "sc",
-   "t": "2026-12-26T06:00",
-   "v": 946,
-   "url": "https://eltiempo.pe/local/rio-piura-supera-los-1-000-m%C2%B3-s-en-el-puente-sanchez-cerro-y-mantiene-en-alerta-a-la-region/"
-  },
-  {
-   "e": "ta",
-   "t": "2026-12-26T08:00",
-   "v": 855.2,
-   "url": "https://eltiempo.pe/local/rio-piura-supera-los-1-000-m%C2%B3-s-en-el-puente-sanchez-cerro-y-mantiene-en-alerta-a-la-region/"
-  },
-  {
-   "e": "sc",
-   "t": "2026-12-26T08:00",
-   "v": 986,
-   "url": "https://eltiempo.pe/local/rio-piura-supera-los-1-000-m%C2%B3-s-en-el-puente-sanchez-cerro-y-mantiene-en-alerta-a-la-region/"
-  },
-  {
-   "e": "ta",
-   "t": "2026-12-26T10:00",
-   "v": 830,
-   "url": "https://eltiempo.pe/local/rio-piura-supera-los-1-000-m%C2%B3-s-en-el-puente-sanchez-cerro-y-mantiene-en-alerta-a-la-region/"
-  },
-  {
-   "e": "sc",
-   "t": "2026-12-26T10:00",
-   "v": 1014,
-   "url": "https://eltiempo.pe/local/rio-piura-supera-los-1-000-m%C2%B3-s-en-el-puente-sanchez-cerro-y-mantiene-en-alerta-a-la-region/"
-  },
   {
    "e": "ta",
    "t": "2026-12-28T00:00",
@@ -783,10 +761,34 @@
    "t": "2026-12-30T14:00",
    "v": 1887,
    "url": "https://x.com/CoerPiuraRegion/status/2138368983803813898"
+  },
+  {
+   "e": "sc",
+   "t": "2026-12-30T16:00",
+   "v": 1851,
+   "url": "https://piuravirtual.com/rio-piura-podria-volver-nivel-rojo-senamhi-lluvias-mas-100-milimetros-30-31-diciembre-2026-bajo-piura/"
+  },
+  {
+   "e": "na",
+   "t": "2026-12-30T19:00",
+   "v": 460.8,
+   "url": "https://x.com/CoerPiuraRegion/status/2138436614279791020"
+  },
+  {
+   "e": "ta",
+   "t": "2026-12-30T19:00",
+   "v": 1199,
+   "url": "https://x.com/CoerPiuraRegion/status/2138436614279791020"
+  },
+  {
+   "e": "sc",
+   "t": "2026-12-30T19:00",
+   "v": 1799,
+   "url": "https://x.com/CoerPiuraRegion/status/2138436614279791020"
   }
  ],
  "via": {
-  "revisado": "2026-12-30T16:26",
+  "revisado": "2026-12-30T20:29",
   "puntos": [
    {
     "k": "sl",
@@ -817,10 +819,10 @@
    "nota": "Entre Sullana y Talara, en La Brea, se pasa con restricción en los km 1071 y 1082. También hay paso restringido entre Piura y Sullana, en el km 1008. Así estaba el mapa a la 1:28 p. m. del 30",
    "nq": "Sutran, en Piura Virtual",
    "nurl": "https://piuravirtual.com/carreteras-cortadas-piura-hoy-miercoles-30-diciembre-2026-chulucanas-sin-paso-lista-sutran/",
-   "nota2": "El Gobierno anunció vuelos, sobre todo para emergencias, y el buque B. A. P. Pisco para llevar personas y productos. Hasta las 2:30 p. m. no había fecha, horarios ni forma de inscribirse",
-   "nq2": "Piura Virtual",
-   "nurl2": "https://piuravirtual.com/piura-tumbes-en-lancha-desde-talara-cuanto-cuesta-puente-parinas-cortado-puente-maritimo-marina-30-diciembre-2026/",
-   "nota3": "No subas a una lancha sin confirmarlo antes con la Capitanía de Talara: Piura Virtual no encontró un comunicado oficial que diga cuáles pueden llevar pasajeros. Algunos cruzan de Talara a Lobitos o a El Ñuro por unos S/ 40, y hay denuncias de cobros de hasta S/ 120",
+   "nota2": "La Fuerza Aérea empezó la tarde del 30 los vuelos de Talara a Tumbes para personas varadas, con prioridad para niños, mujeres y adultos mayores. Se detuvieron por mal tiempo y continúan el jueves 31, de ida y vuelta. Hasta las 6:28 p. m. del 30 no se conocían horarios, lugar ni forma de inscribirse: pregunta en la municipalidad y lleva el DNI de cada persona",
+   "nq2": "Piura Virtual, con datos del Ministerio de Defensa",
+   "nurl2": "https://piuravirtual.com/puente-aereo-talara-tumbes-vuelos-fuerza-aerea-varados-puente-parinas-quien-tiene-prioridad-30-diciembre-2026/",
+   "nota3": "No subas a una lancha sin confirmarlo antes con la Capitanía de Talara: Piura Virtual no encontró un comunicado oficial que diga cuáles pueden llevar pasajeros. Algunos cruzan de Talara a Lobitos o a El Ñuro por unos S/ 40, y hay denuncias de cobros de hasta S/ 120. El Gobierno también anunció el buque B. A. P. Pisco para llevar personas y productos; hasta las 2:30 p. m. del 30 no había fecha ni horarios para pasajeros",
    "nq3": "Piura Virtual",
    "nurl3": "https://piuravirtual.com/piura-tumbes-en-lancha-desde-talara-cuanto-cuesta-puente-parinas-cortado-puente-maritimo-marina-30-diciembre-2026/"
   }
